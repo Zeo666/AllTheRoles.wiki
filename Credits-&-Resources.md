@@ -1,6 +1,6 @@
 ## Contributors
 <b>[HannahTheBeef](https://ko-fi.com/hannahthebeef)</b> - For the some of the new button graphics, ingame art & hats.\
-<b>Blankboi</b> & <b>MC-AS-Huier</b> - For the simplified chinese translation.\
+<b>Blankboi</b> & <b>MC-AS-Huier</b> - For the simplified Chinese translation.\
 <b>[Himicane](https://www.twitch.tv/himicane)</b> - For providing so many hats previously seen in TownOfUs-R
 
 ## Mod Development
