@@ -1,15 +1,15 @@
-### Contributors
+## Contributors
 <b>[HannahTheBeef](https://ko-fi.com/hannahthebeef)</b> - For the some of the new button graphics, ingame art & hats.\
 <b>Blankboi</b> & <b>MC-AS-Huier</b> - For the simplified chinese translation.\
 <b>[Himicane](https://www.twitch.tv/himicane)</b> - For providing so many hats previously seen in TownOfUs-R
 
-### Mod Development
+## Mod Development
 [Reactor](https://github.com/NuclearPowered/Reactor) - The framework of the mod.\
 [BepInEx](https://github.com/BepInEx) - For hooking game functions.\
 [BryBry16](https://github.com/Brybry16/BetterPolus) - For the code used for Better Polus.\
 [Submerged](https://github.com/SubmergedAmongUs/Submerged) - For the submerged map by 5up and the submerged team.
 
-### Role & Modifier Ideas
+## Role & Modifier Ideas
 [Among-Us-Sheriff-Mod](https://github.com/Woodi-dev/Among-Us-Sheriff-Mod) - For the Sheriff role from <b>Woodi-dev</b>.\
 [Among-Us-Love-Couple-Mod](https://github.com/Woodi-dev/Among-Us-Love-Couple-Mod) - For the inspiration of Lovers modifier from <b>Woodi-dev</b>.\
 [ExtraRolesAmongUs](https://github.com/NotHunter101/ExtraRolesAmongUs) - For the Engineer & Medic roles from <b>NotHunter101</b>.\
