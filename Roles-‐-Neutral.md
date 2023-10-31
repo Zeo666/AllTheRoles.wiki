@@ -385,14 +385,3 @@ The Berserker or War needs to be the last killer alive to win the game.
 | Berserk Duration | The duration of the Berserker's berserk ability | Time | 10s |
 | War Kill Cooldown | The cooldown of the War's kill ability | Time | 25s |
 | War Can Vent | Whether the War can Vent | Toggle | False |
-
------------------------
-## Pelican
-The Pelican is a Neutral role with the ability to devour other players.
-
-**Game Options**
-| Name | Description | Type | Default |
-|----------|:-------------:|:------:|:------:|
-| Pelican | The percentage probability of the Pelican appearing | Percentage | 0% |
-| Devour Cooldown | The cooldown of the Pelican's devour ability | Time | 25s |
-| Can Vent | Whether the Pelican can Vent | Toggle | False |
