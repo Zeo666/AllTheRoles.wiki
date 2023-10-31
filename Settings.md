@@ -75,7 +75,6 @@
 | No Cameras First Round | Whether cameras are disabled in the first round | Toggle | False |
 | Tasks To Unlock Cameras | Number of tasks needed to be completed before cameras can be used | Number | 0 |
 | Random Spawns | Players will spawn at random points in the map at the start of a game | Toggle | False |
-| Ghost Speed | Speed of players once they are dead | Factor | 1.5x |
 
 -----------------------
 ## Map Settings
@@ -86,7 +85,6 @@
 | Random Map Mira | Mira Chance | Percentage | 0% |
 | Random Map Polus | Polus Chance | Percentage | 0% |
 | Random Map Airship | Airship Chance | Percentage | 0% |
-| Random Map Fungle | Fungle Chance | Percentage | 0% |
 <!--| Random Map Submerged | Submerged Chance | Percentage | 0% |-->
 
 -----------------------
