@@ -19,7 +19,7 @@ The Haunter is a dead Crewmate that can reveal Impostors if they finish all thei
 Upon finishing all of their tasks, Impostors are revealed to alive crewmates after a meeting is called.\
 However, if the Haunter is clicked they lose their ability to reveal Impostors and are once again a normal ghost.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Haunter | The percentage probability of the Haunter appearing | Percentage | 0% |
@@ -34,7 +34,7 @@ The Investigator is a Crewmate that can see the footprints of players.\
 Every footprint disappears after a set amount of time.\
 The Investigator can view the security cameras from anywhere on the map.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Investigator | The percentage probability of the Investigator appearing | Percentage | 0% |
@@ -52,7 +52,7 @@ The Mystic is a Crewmate that gets an alert revealing when someone has died.\
 On top of this, the Mystic briefly gets an arrow pointing in the direction of the body.\
 They Mystic can also see what other players are doing from their POV with the Mind Vision ability.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Mystic | The percentage probability of the Mystic appearing | Percentage | 0% |
@@ -67,7 +67,7 @@ Based on settings, the Priest can find out whether a role is Good or Evil.\
 A player's name will change color to their team.\
 The Priest also has the Sancitfy ability which creates an area where no interacting can occur.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Priest | The percentage probability of the Priest appearing | Percentage | 0% |
@@ -88,7 +88,7 @@ The names of the Impostors will also show up as red on their screen.\
 Based on game settings, the Snitch may not know who they are until they have one task left.\
 However, when they only have a single task left, the Impostors get an arrow pointing towards the Snitch.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Snitch | The percentage probability of the Snitch appearing | Percentage | 0% |
@@ -103,7 +103,7 @@ The Spy is a Crewmate that gains more information when on Admin Table and can op
 On Admin Table, the Spy can see the colors of every person on the map.\
 The Spy can also vent, and has a lighter ability that temporarily increases their vision.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Spy | The percentage probability of the Spy appearing | Percentage | 0% |
@@ -121,7 +121,7 @@ In the following meeting, all players who triggered a trap will have their role 
 However, this is done so in a random order, not stating who entered the trap, nor what role a specific player is.\
 The Trapper can also place traps on vents which roots the player who triggered it in place and alerts the Trapper.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Trapper | The percentage probability of the Trapper appearing | Percentage | 0% |
@@ -141,7 +141,7 @@ The Sheriff is a Crewmate that has the ability to eliminate the Impostors using 
 However, if they kill a Crewmate or a Neutral player they can't kill, they instead die themselves.\
 During meetings, the Sheriff can choose to kill someone by guessing their role, however, if they guess incorrectly, they die instead.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Sheriff | The percentage probability of the Sheriff appearing | Percentage | 0% |
@@ -172,7 +172,7 @@ Handcuffs disable:
 - Duration starts after the handcuffs become visible.
 - Deputy can not be in game without Sheriff.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Deputy | The percentage probability of the Deputy appearing | Percentage | 0% |
@@ -188,7 +188,7 @@ The Veteran is a Crewmate that can go on alert.\
 When the Veteran is on alert, anyone, whether crew, neutral or impostor, if they interact with the Veteran, they die.\
 The veteran can also vent and if attacked while in a vent the perpetrator is killed instead.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Veteran | The percentage probability of the Veteran appearing | Percentage | 0% |
@@ -205,7 +205,7 @@ They can also track other players by tracking them during a round.\
 Once they track someone, an arrow is continuously pointing to them, which updates in set intervals.\
 If the Vigilante is voted off they actually survive and spawn in a random vent with an extra shot.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Vigilante | The percentage probability of the Vigilante appearing | Percentage | 0% |
@@ -222,7 +222,7 @@ Upon finding a dead body, the Altruist can hit their revive button, risking sacr
 If enabled, the dead body disappears, so only they Altruist's body remains at the scene.\
 After a set period of time, the player will be resurrected, if the revival isn't interrupted.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Altruist | The percentage probability of the Altruist appearing | Percentage | 0% |
@@ -238,7 +238,7 @@ The Medic can view vitals from anywhere on the map.\
 If the Medic reports a dead body, they can get a report containing clues to the Killer's identity.\
 A report can contain the name of the killer or the color type (Darker/Lighter)
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Medic | The percentage probability of the Medic appearing | Percentage | 0% |
@@ -258,7 +258,7 @@ A report can contain the name of the killer or the color type (Darker/Lighter)
 The Engineer is a Crewmate that can fix sabotages from anywhere on the map.\
 They can use vents to get across the map easily, and can seal them up too so noone else can enter or exit them.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Engineer | The percentage probability of the Engineer appearing | Percentage | 0% |
@@ -276,7 +276,7 @@ They have the option to abstain their vote during a meeting, adding that vote to
 As long as not everyone has voted, the Mayor can use as many votes from their Vote Bank as they please.\
 Regardless of if everyone has voted or not the Mayor can dump all their votes on a target in one click.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Mayor | The percentage probability of the Mayor appearing | Percentage | 0% |
@@ -291,7 +291,7 @@ If the Medium uses this ability and no one is dead, nothing will happen.\
 However, if someone is dead, the Medium and the dead player will be able to see each other and communicate from beyond the grave!\
 After a meeting the Medium can view the souls of the dead and can ask them for more information.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Medium | The percentage probability of the Medium appearing | Percentage | 0% |
@@ -309,7 +309,7 @@ Nothing but movements and kills are affected.\
 The Time Lord also has a Time Shield that they can use to protect themselves and the attacker will get rewinded by themselves.\
 If enabled, the Time Lord can't use Vitals to make things more balanced.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Time Lord | The percentage probability of the Time Lord appearing | Percentage | 0% |
@@ -326,7 +326,7 @@ If enabled, the Time Lord can't use Vitals to make things more balanced.
 The Transporter is a Crewmate that can change the locations of two random players at will.\
 Players who have been transported are alerted with a blue flash on their screen.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Transporter | The percentage probability of the Transporter appearing | Percentage | 0% |
@@ -341,7 +341,7 @@ Players who have been transported are alerted with a blue flash on their screen.
 The bodyguard is a Crewmate that can protect another player from being killed and taking their place as the victim,\
 with an option to also kill the attacker.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Bodyguard | The percentage probability of the Bodyguard appearing | Percentage | 0% |
@@ -357,7 +357,7 @@ They can choose to use each dead players as many times as they wish.
 **NOTE:**
 - The Imitator can't become the Mayor or the Snitch
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Imitator | The percentage probability of the Imitator appearing | Percentage | 0% |
@@ -372,7 +372,7 @@ Players taunted only reset if the Tank uses their Taunt ability again.\
 **NOTE:**
 - Taunt it lasts through meetings
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Tank | The percentage probability of the Tank appearing | Percentage | 0% |
