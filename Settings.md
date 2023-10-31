@@ -122,7 +122,7 @@ The Assassin Ability is given to a certain number of Impostors or Neutral Killer
 This ability gives the Impostor or Neutral Killer a chance to kill during meetings by guessing the roles or modifiers of others.\
 If they guess wrong, they die instead.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Number of Impostor Assassins | How many Impostors can Assassinate | Number | 1 |
