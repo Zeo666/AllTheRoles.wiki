@@ -1,5 +1,3 @@
-# Change Log
-
   <details>
     <summary> v0.11.6 BETA </summary>
     <ul>
