@@ -1,10 +1,9 @@
 ## Detective
-### **Team: Crewmates**
 The Detective is a Crewmate that can examine the chalk outlines of the recently dead.\
 Once examined the Detective can then inspect players to find victims killer. \
 Killers flash red, but the innocent flash green.
 
-### Game Options
+**Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Detective | The percentage probability of the Detective appearing | Percentage | 0% |
@@ -16,7 +15,6 @@ Killers flash red, but the innocent flash green.
 
 -----------------------
 ## Haunter
-### **Team: Crewmates**
 The Haunter is a dead Crewmate that can reveal Impostors if they finish all their tasks.\
 Upon finishing all of their tasks, Impostors are revealed to alive crewmates after a meeting is called.\
 However, if the Haunter is clicked they lose their ability to reveal Impostors and are once again a normal ghost.
@@ -32,7 +30,6 @@ However, if the Haunter is clicked they lose their ability to reveal Impostors a
 
 -----------------------
 ## Investigator
-### **Team: Crewmates**
 The Investigator is a Crewmate that can see the footprints of players.\
 Every footprint disappears after a set amount of time.\
 The Investigator can view the security cameras from anywhere on the map.
@@ -51,7 +48,6 @@ The Investigator can view the security cameras from anywhere on the map.
 
 -----------------------
 ## Mystic
-### **Team: Crewmates**
 The Mystic is a Crewmate that gets an alert revealing when someone has died.\
 On top of this, the Mystic briefly gets an arrow pointing in the direction of the body.\
 They Mystic can also see what other players are doing from their POV with the Mind Vision ability.
@@ -66,7 +62,6 @@ They Mystic can also see what other players are doing from their POV with the Mi
 
 -----------------------
 ## Priest
-### **Team: Crewmates**
 The Priest is a Crewmate that can reveal the alliance of other players.\
 Based on settings, the Priest can find out whether a role is Good or Evil.\
 A player's name will change color to their team.\
@@ -88,7 +83,6 @@ The Priest also has the Sancitfy ability which creates an area where no interact
 
 -----------------------
 ## Snitch
-### **Team: Crewmates**
 The Snitch is a Crewmate that can get arrows pointing towards the Impostors, once all their tasks are finished.\
 The names of the Impostors will also show up as red on their screen.\
 Based on game settings, the Snitch may not know who they are until they have one task left.\
@@ -105,7 +99,6 @@ However, when they only have a single task left, the Impostors get an arrow poin
 
 -----------------------
 ## Spy
-### **Team: Crewmates**
 The Spy is a Crewmate that gains more information when on Admin Table and can open the admin table from anywhere on the map.\
 On Admin Table, the Spy can see the colors of every person on the map.\
 The Spy can also vent, and has a lighter ability that temporarily increases their vision.
@@ -122,7 +115,6 @@ The Spy can also vent, and has a lighter ability that temporarily increases thei
 
 -----------------------
 ## Trapper
-### **Team: Crewmates**
 The Trapper is a Crewmate that can place traps around the map.\
 When players enter a trap they trigger the trap.\
 In the following meeting, all players who triggered a trap will have their role displayed to the trapper.\
@@ -145,7 +137,6 @@ The Trapper can also place traps on vents which roots the player who triggered i
 
 -----------------------
 ## Sheriff
-### **Team: Crewmates**
 The Sheriff is a Crewmate that has the ability to eliminate the Impostors using their kill button.\
 However, if they kill a Crewmate or a Neutral player they can't kill, they instead die themselves.\
 During meetings, the Sheriff can choose to kill someone by guessing their role, however, if they guess incorrectly, they die instead.
@@ -169,7 +160,6 @@ During meetings, the Sheriff can choose to kill someone by guessing their role, 
 
 -----------------------
 ## Deputy
-### **Team: Crewmates**
 The Deputy has the ability to handcuff a player.\
 Handcuffs will be hidden until the handcuffed player try to use a disabled button/hotkey.\
 Handcuffs disable:
@@ -194,7 +184,6 @@ Handcuffs disable:
 
 -----------------------
 ## Veteran
-### **Team: Crewmates**
 The Veteran is a Crewmate that can go on alert.\
 When the Veteran is on alert, anyone, whether crew, neutral or impostor, if they interact with the Veteran, they die.\
 The veteran can also vent and if attacked while in a vent the perpetrator is killed instead.
@@ -211,7 +200,6 @@ The veteran can also vent and if attacked while in a vent the perpetrator is kil
 
 -----------------------
 ## Vigilante
-### **Team: Crewmates**
 The Vigilante is a Crewmate that has only one shot available to them.\
 They can also track other players by tracking them during a round.\
 Once they track someone, an arrow is continuously pointing to them, which updates in set intervals.\
@@ -229,7 +217,6 @@ If the Vigilante is voted off they actually survive and spawn in a random vent w
 
 -----------------------
 ## Altruist
-### **Team: Crewmates**
 The Altruist is a Crewmate that is capable of reviving dead players.\
 Upon finding a dead body, the Altruist can hit their revive button, risking sacrificing themselves for the revival of another player.\
 If enabled, the dead body disappears, so only they Altruist's body remains at the scene.\
@@ -245,7 +232,6 @@ After a set period of time, the player will be resurrected, if the revival isn't
 
 -----------------------
 ## Medic
-### **Team: Crewmates**
 The Medic is a Crewmate that can give any player a shield that will make them immortal until the Medic dies.\
 A Shielded player cannot be Shifted into, Hacked or Killed by anyone, unless by suicide.\
 The Medic can view vitals from anywhere on the map.\
@@ -269,7 +255,6 @@ A report can contain the name of the killer or the color type (Darker/Lighter)
 
 -----------------------
 ## Engineer
-### **Team: Crewmates**
 The Engineer is a Crewmate that can fix sabotages from anywhere on the map.\
 They can use vents to get across the map easily, and can seal them up too so noone else can enter or exit them.
 
@@ -285,7 +270,6 @@ They can use vents to get across the map easily, and can seal them up too so noo
 
 -----------------------
 ## Mayor
-### **Team: Crewmates**
 The Mayor is a Crewmate that can vote multiple times.\
 The Mayor has a Vote Bank, which is the number of times they can vote.\
 They have the option to abstain their vote during a meeting, adding that vote to the Vote Bank.\
@@ -301,7 +285,6 @@ Regardless of if everyone has voted or not the Mayor can dump all their votes on
 
 -----------------------
 ## Medium
-### **Team: Crewmates**
 The Medium is a Crewmate that can see ghosts.\
 During each round the Medium has an ability called Mediate.\
 If the Medium uses this ability and no one is dead, nothing will happen.\
@@ -320,7 +303,6 @@ After a meeting the Medium can view the souls of the dead and can ask them for m
 
 -----------------------
 ## Time Lord
-### **Team: Crewmates**
 The Time Lord is a Crewmate that can rewind time and reverse the positions of all players.\
 If enabled, any players killed during this time will be revived.\
 Nothing but movements and kills are affected.\
@@ -341,7 +323,6 @@ If enabled, the Time Lord can't use Vitals to make things more balanced.
 
 -----------------------
 ## Transporter
-### **Team: Crewmates**
 The Transporter is a Crewmate that can change the locations of two random players at will.\
 Players who have been transported are alerted with a blue flash on their screen.
 
@@ -357,7 +338,6 @@ Players who have been transported are alerted with a blue flash on their screen.
 
 -----------------------
 ## Bodyguard
-### **Team: Crewmates**
 The bodyguard is a Crewmate that can protect another player from being killed and taking their place as the victim,\
 with an option to also kill the attacker.
 
@@ -370,7 +350,6 @@ with an option to also kill the attacker.
 
 -----------------------
 ## Imitator
-### **Team: Crewmates**
 The Imitator is a Crewmate that can mimic dead crewamtes.\
 During meetings the Imitator can select who they are going to imitate the following round from the dead.\
 They can choose to use each dead players as many times as they wish.
@@ -385,7 +364,6 @@ They can choose to use each dead players as many times as they wish.
 
 -----------------------
 ## Tank
-### **Team: Crewmates**
 The Tank is a crewmate role with the ability to taunt other players.\
 If a taunted player tries to attack the Tank, the attack fails.\
 When this happens the Tank then gets the ability to counter attack and kill their attacker.\
