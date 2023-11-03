@@ -75,6 +75,7 @@
 | No Cameras First Round | Whether cameras are disabled in the first round | Toggle | False |
 | Tasks To Unlock Cameras | Number of tasks needed to be completed before cameras can be used | Number | 0 |
 | Random Spawns | Players will spawn at random points in the map at the start of a game | Toggle | False |
+| Ghost Speed | The speed at which dead players can travel | Factor | 1.5x |
 
 -----------------------
 ## Map Settings
@@ -85,6 +86,7 @@
 | Random Map Mira | Mira Chance | Percentage | 0% |
 | Random Map Polus | Polus Chance | Percentage | 0% |
 | Random Map Airship | Airship Chance | Percentage | 0% |
+| Random Map Fungle | Fungle Chance | Percentage | 0% |
 <!--| Random Map Submerged | Submerged Chance | Percentage | 0% |-->
 
 -----------------------
@@ -115,7 +117,6 @@
 
 -----------------------
 ## Assassin Ability
-
 The Assassin Ability is given to a certain number of Impostors or Neutral Killers.\
 This ability gives the Impostor or Neutral Killer a chance to kill during meetings by guessing the roles or modifiers of others.\
 If they guess wrong, they die instead.

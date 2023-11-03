@@ -1,5 +1,25 @@
-## v0.11.5 BETA
+## v0.11.6 BETA
+* Added: Compatibility with Among Us version 2023.10.24
+* Added: Pelican neutral killing role
+* Added: "Ghost Speed" game setting
+* Added: The Fungle map to random map game settings
+* Added: Lobby welcome message
+* Changed: Updated War description
+* Changed: Draft starts with a fade to black
+* Changed: Astral form ends and transports the player back to their original position
+* Changed: Lobby settings UI text has been polished
+* Changed: Vampire only transforms when the lights are completely out
+* Changed: When the Vigilante is voted out their role will be revealed in the next meeting and they can not be assassinated
+* Changed: Text on task panel now shows number of tasks left
+* Fixed: Medic shield effecting the Medic and not their target
+* Fixed: Scorpion red arrow showing for everyone and pointing at a single location
+* Fixed: Banner showing when the credits screen is displayed
+* Fixed: Classic role generation errors
+* Fixed: Blackmailer target not having a black name for the Blackmailer
+* Fixed: End game screen not showing all the winners
+* Fixed: Several smaller bugs/errors
 
+## v0.11.5 BETA
 * Added: Berserker/War neutral killing roles
 * Updated: Removed Vent trap role report chat info
 * Updated: Overlay handler to be more efficient
@@ -12,11 +32,9 @@
 * Fixed: Several smaller bugs/errors
 
 ## v0.11.4 BETA
-
 * Fixed: Reverted BepInEx to version 6.0.0-be.671 to prevent fatal error on startup
 
 ## v0.11.3 BETA
-
 * Added: Submerged 2023.8.2 compatibility
 * Added: Discord support
 * Added: Host information to the lobby settings text
@@ -53,7 +71,6 @@
 * Removed: LobbySize game setting for stability purposes
 
 ## v0.11.2 BETA 
-
 * Added: Bread button graphics for the Baker
 * Added: Starve button graphics for the Famine
 * Added: Scare button graphics for the Banshee
@@ -65,11 +82,9 @@
 * Fixed: Professional causing duplicate body reports
 
 ## v0.11.1 BETA
-
 * Fixed: Classic game mode not loading roles correctly under certain circumstances
 
 ## v0.11.0 BETA
-
 * Added: Compatibility with Among Us version 2023.7.12
 * Added: New "Draft" game mode
 * Added: Tank crewmate killer role
@@ -139,7 +154,6 @@
 * Fixed: Several smaller bugs/errors
 
 ## v0.10.3 BETA
-
 * Added: "Sheriff No First Round Kill" game setting
 * Added: "Hide Obstructed Player Names" game setting
 * Added: "No Cameras First Round" game setting
@@ -155,7 +169,6 @@
 * Fixed: Several smaller bugs/errors
 
 ## v0.10.2 BETA
-
 * Added: New "All Any" game mode
 * Updated: The Guardian Angel now can't become the Poltergeist in case their target wins
 * Fixed: Investigator footprints not appearing
@@ -167,7 +180,6 @@
 * Fixed: Several smaller bugs/errors
 
 ## v0.10.1 BETA
-
 * Updated: Chinese translation
 * Fixed: Avenger causing black screens after meeting if they disconnected
 * Fixed: Bomber icon appearing in meeting if bomb hasn't activated yet
@@ -177,7 +189,6 @@
 * Fixed: Several smaller bugs/errors
 
 ## v0.10.0 BETA
-
 * Added: Compatibility for Among Us version 2023.3.28
 * Added: Imitator crewmate role
 * Updated: BepInEx to version 6.0.0-be.668

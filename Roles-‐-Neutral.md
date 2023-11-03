@@ -205,7 +205,6 @@ How the Lawyer wins:
 
 -----------------------
 ## Vulture
-The Vulture does not have any tasks, they have to win the game as a solo.\
 The Vulture is a neutral role that must eat a specified number of corpses (depending on the options) in order to win.\
 Depending on the options, when a player dies, the Vulture gets an arrow pointing to the corpse.\
 If there is a Vulture in the game, there can't be a Altruist, Janitor or Necromancer.
@@ -389,3 +388,16 @@ The Berserker or War needs to be the last killer alive to win the game.
 | Berserk Duration | The duration of the Berserker's berserk ability | Time | 10s |
 | War Kill Cooldown | The cooldown of the War's kill ability | Time | 25s |
 | War Can Vent | Whether the War can Vent | Toggle | False |
+
+-----------------------
+## Pelican
+The Pelican is an Neutral role with its own win condition.\
+They can swallow players whole, but they do not die until a meeting is called. \
+If the Pelican is killed before a meeting is called, any players currently swallowed are released.
+
+**Game Options**
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Pelican | The percentage probability of the Pelican appearing | Percentage | 0% |
+| Devour Cooldown | The cooldown of the Pelican's devour ability | Time | 25s |
+| Can Vent | Whether the Pelican can Vent | Toggle | False |
