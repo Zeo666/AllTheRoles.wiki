@@ -5,7 +5,7 @@ During the game, the Grenadier has the option to throw down a smoke grenade whic
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Grenadier | The percentage probability of the Grenadier appearing | Percentage | 0% |
+| Grenadier | The percentage probability of the Grenadier appearing | Percentage | 50% |
 | Flash Grenade Cooldown | The cooldown of the Grenadier's Flash button | Time | 25s |
 | Flash Grenade Duration | How long the Flash Grenade lasts for | Time | 10s |
 | Flash Radius | How wide the flash radius is | Factor | 1x |
@@ -21,7 +21,7 @@ They can then Morph into that person at any time for a limited amount of time.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Morphling | The percentage probability of the Morphling appearing | Percentage | 0% |
+| Morphling | The percentage probability of the Morphling appearing | Percentage | 50% |
 | Morph Cooldown | The cooldown of the Morphling's Morph button | Time | 25s |
 | Morph Duration | How long the Morph lasts for | Time | 10s |
 | Can Vent | Whether the Morphling can Vent | Toggle | False |
@@ -33,7 +33,7 @@ The Swooper is an Impostor that can temporarily turn invisible.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Swooper | The percentage probability of the Swooper appearing | Percentage | 0% |
+| Swooper | The percentage probability of the Swooper appearing | Percentage | 50% |
 | Swoop Cooldown | The cooldown of the Swooper's Swoop button | Time | 25s |
 | Swoop Duration | How long the Swooping lasts for | Time | 10s |
 | Can Vent | Whether the Swooper can Vent | Toggle | False |
@@ -46,7 +46,7 @@ When they poison a player, the poisoned player dies either upon the start of the
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Poisoner | The percentage probability of the Poisoner appearing | Percentage | 0% |
+| Poisoner | The percentage probability of the Poisoner appearing | Percentage | 50% |
 | Poison Cooldown | The cooldown of the Poisoner's Poison button | Time | 25s |
 | Poison Kill Delay | The delay of the kill after being poisoned | Time | 5s |
 | Can Vent | Whether the Poisoner can Vent | Toggle | False |
@@ -60,7 +60,7 @@ Once this player has turned into the Traitor their alliance sits with the Impost
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Traitor | The percentage probability of the Traitor appearing | Percentage | 0% |
+| Traitor | The percentage probability of the Traitor appearing | Percentage | 50% |
 | Latest Spawn | The minimum number of people alive when a Traitor can spawn | Number | 5 |
 | Traitor Won't Spawn if Neutral Killing are Alive | Whether the Traitor won't spawn if any Neutral Killing roles are alive | Toggle | False |
 
@@ -73,7 +73,7 @@ This prevents the blackmailed person from speaking during the next meeting.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Blackmailer | The percentage probability of the Blackmailer appearing | Percentage | 0% |
+| Blackmailer | The percentage probability of the Blackmailer appearing | Percentage | 50% |
 | Blackmail Cooldown | The cooldown of the Blackmailer's Blackmail button | Time | 10s |
 
 -----------------------
@@ -85,7 +85,7 @@ If there is a Janitor in the game, there can't be a Vulture, Altruist or Necroma
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Janitor | The percentage probability of the Janitor appearing | Percentage | 0% |
+| Janitor | The percentage probability of the Janitor appearing | Percentage | 50% |
 | Trigger Both Cooldowns | If set to true, casting clean will also trigger cooldown of the kill button and vice versa (but the two cooldowns may vary) | Toggle | False |
 
 -----------------------
@@ -96,7 +96,7 @@ These vents only connect to each other, forming a new passway.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Miner | The percentage probability of the Miner appearing | Percentage | 0% |
+| Miner | The percentage probability of the Miner appearing | Percentage | 50% |
 | Mine Cooldown | The cooldown of the Miner's Mine button | Time | 25s |
 
 -----------------------
@@ -106,7 +106,7 @@ The Undertaker is an Impostor that can drag and drop bodies.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Undertaker | The percentage probability of the Undertaker appearing | Percentage | 0% |
+| Undertaker | The percentage probability of the Undertaker appearing | Percentage | 50% |
 | Drag Cooldown | The cooldown of the Undertaker Drag ability | Time | 25s |
 | Can Vent | Whether the Undertaker can Vent | Toggle | False |
 | Can Vent while Dragging | Whether the Undertaker can Vent when they are Dragging a Body | Toggle | False |
@@ -120,7 +120,7 @@ Everyone then goes grey for a certain period of time, along with their names dis
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Camouflager | The percentage probability of the Camouflager appearing | Percentage | 0% |
+| Camouflager | The percentage probability of the Camouflager appearing | Percentage | 50% |
 | Camouflage Cooldown | The cooldown of the Camouflager's Camouflage button | Time | 25s |
 | Camouflage Duration | How long the Camouflage lasts for | Time | 10s |
 
@@ -139,7 +139,7 @@ Depending on the options, there'll be an arrow pointing towards the current targ
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Bounty Hunter | The percentage probability of the Bounty Hunter appearing | Percentage | 0% |
+| Bounty Hunter | The percentage probability of the Bounty Hunter appearing | Percentage | 50% |
 | Duration After Which Bounty Changes | - | Time | 60s |
 | Cooldown After Killing Bounty | - | Time | 3s |
 | Additional Cooldown After Killing Others | Time will be added to the normal impostor cooldown if the Bounty Hunter kills a not-bounty player | Time | 20s |
@@ -161,7 +161,7 @@ The Warlock can still perform normal kills, but the two buttons share the same c
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Warlock | The percentage probability of the Warlock appearing | Percentage | 0% |
+| Warlock | The percentage probability of the Warlock appearing | Percentage | 50% |
 | Curse Cooldown | Cooldown for using the Curse and curse Kill | Time | 0% |
 | Curse Root Time | Time the Warlock is rooted in place after killing using the curse | Time | 3s |
 | Trigger Both Cooldowns | If set to true, casting a spell will also trigger cooldown of the kill button and vice versa (but the two cooldowns may vary) | Toggle | False |
@@ -183,7 +183,7 @@ Depending on the options you can choose whether voting the Witch out will save a
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Witch | The percentage probability of the Witch appearing | Percentage | 0% |
+| Witch | The percentage probability of the Witch appearing | Percentage | 50% |
 | Hex Spell Casting Cooldown | - | Time | 30s |
 | Hex Additional Cooldown | The spell casting cooldown will be increased by the amount you set here after each spell | Time | 10s |
 | Witch Can Spell Everyone | If set to false, the witch can't spell the Spy and other Impostors | Toggle | True |
@@ -211,7 +211,7 @@ When performing a ninja ability kill, the ninja can be invisible for some second
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Ninja | The percentage probability of the Ninja appearing | Percentage | 0% |
+| Ninja | The percentage probability of the Ninja appearing | Percentage | 50% |
 | Ninja Mark Cooldown | Cooldown for using the Mark/Assasinate ability | Time | 25s |
 | Ninja Knows Location Of Target | If enabled an arrow indicates the direction of the Ninjas target | Toggle | False |
 | Trace Duration | The time that the leaves remain after a kill | Time | 5s |
@@ -227,7 +227,7 @@ however if they do not kill within a certain time frame, they will stay dead.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Astral | The percentage probability of the Astral appearing | Percentage | 0% |
+| Astral | The percentage probability of the Astral appearing | Percentage | 50% |
 | Astral Cooldown | Astral Form Cooldown | Time | 25s |
 | Astral Duration | Astral Form Duration | Time | 10s |
 | Can Vent | Whether the Astral can Vent | Toggle | False |
@@ -240,7 +240,7 @@ If there is a Necromancer in the game, there can't be a Vulture, Altruist or Jan
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Necromancer | The percentage probability of the Necromancer appearing | Percentage | 0% |
+| Necromancer | The percentage probability of the Necromancer appearing | Percentage | 50% |
 | Raise Duration | The time that you need to stay next to the a body in order to raise the dead player | Time | 1s |
 | Raise Cooldown | Cooldown for using the Raise ability | Time | 10s |
 | Raise Additional Cooldown | The spell casting cooldown will be increased by the amount you set here after each raise | Time | 10s |
@@ -255,7 +255,7 @@ The Scorpion is an Impostor who can mark a player for teleportation and teleport
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Scorpion | The percentage probability of the Scorpion appearing | Percentage | 0% |
+| Scorpion | The percentage probability of the Scorpion appearing | Percentage | 50% |
 | Teleport Cooldown | Cooldown for using the Teleport ability | Time | 10s |
 | Scorpion Knows Target Location | Show an arrow pointing to the marked target | Toggle | True |
 | Can Vent | Whether the Scorpion can Vent | Toggle | False |
@@ -267,7 +267,7 @@ The Outlaw is an Impostor who can kill twice in a row within a certain time fram
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Outlaw | The percentage probability of the Outlaw appearing | Percentage | 0% |
+| Outlaw | The percentage probability of the Outlaw appearing | Percentage | 50% |
 | Kill Cooldown | Cooldown for using the Kill ability | Time | 10s |
 | Second Kill Cooldown | Time window that Outlaw can kill again before cooldown is incurred | Time | 10s |
 | Outlaw Vent | Whether the Outlaw can Vent | Toggle | False |
@@ -279,7 +279,7 @@ The Banshee is an Impostor ghost role that can scare the living and root them in
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Banshee | The percentage probability of the Banshee appearing | Percentage | 0% |
+| Banshee | The percentage probability of the Banshee appearing | Percentage | 50% |
 | Scare Cooldown | Cooldown for using the Scare ability | Time | 25s |
 | Scare Duration | Time that the Scare target will be rooted | Time | 3s |
 
@@ -290,7 +290,7 @@ The Sniper is an Impostor role that can kill players from a distance.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Sniper | The percentage probability of the Sniper appearing | Percentage | 0% |
+| Sniper | The percentage probability of the Sniper appearing | Percentage | 50% |
 | Snipe Cooldown | Cooldown for using the Snipe ability | Time | 25s |
 | Can Kill Impostors | Sniper Can Kill Impostors | Toggle | False |
 | Can Vent | Whether the Sniper can Vent | Toggle | False |
@@ -302,7 +302,7 @@ The Possessor is an Impostor role that can take control of players and kill them
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Possessor | The percentage probability of the Possessor appearing | Percentage | 0% |
+| Possessor | The percentage probability of the Possessor appearing | Percentage | 50% |
 | Possess Cooldown | Cooldown for using the Possess ability | Time | 25s |
 | Possess Casting Duration | The time that you need to stay next to the target in order to cast a spell on it | Time | 1s |
 | Possess Delay | The time after casting before the Possessor takes control of their victim | Time | 5s |
@@ -318,7 +318,7 @@ During lights out the Vampire speeds up, turns black and their name becomes red 
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Vampire | The percentage probability of the Vampire appearing | Percentage | 0% |
+| Vampire | The percentage probability of the Vampire appearing | Percentage | 50% |
 | Lights Cooldown | Cooldown for using the Lights ability | Time | 25s |
 | Lights Duration | Duration of the Lights ability | Time | 25s |
 | Kill Cooldown | Cooldown for using the Kill ability | Time | 25s |

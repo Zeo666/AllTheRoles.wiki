@@ -6,7 +6,7 @@ Killers flash red, but the innocent flash green.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Detective | The percentage probability of the Detective appearing | Percentage | 0% |
+| Detective | The percentage probability of the Detective appearing | Percentage | 50% |
 | Examine Cooldown | The cooldown of the Detective's Examine ability | Time | 10s |
 | Inspect Chalk Outline Casting Duration | The time that you need to stay next to the chalk outline in order to examine it | Time | 1s |
 | Show Detective Reports | Whether the Detective should get information when reporting a body | Toggle | True |
@@ -22,7 +22,7 @@ However, if the Haunter is clicked they lose their ability to reveal Impostors a
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Haunter | The percentage probability of the Haunter appearing | Percentage | 0% |
+| Haunter | The percentage probability of the Haunter appearing | Percentage | 50% |
 | When Haunter Can Be Clicked | The amount of tasks remaining when the Haunter Can Be Clicked | Number | 5 |
 | Haunter Alert | The amount of tasks remaining when the Impostors are alreted that the Haunter is nearly finished | Number | 1 |
 | Haunter Reveals Neutral Roles | Whether the Haunter also Reveals Neutral Roles | Toggle | False |
@@ -37,7 +37,7 @@ The Investigator can view the security cameras from anywhere on the map.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Investigator | The percentage probability of the Investigator appearing | Percentage | 0% |
+| Investigator | The percentage probability of the Investigator appearing | Percentage | 50% |
 | Footprint Size | The size of the footprint | Number | 1 |
 | Footprint Interval | The time interval between footprints | Time | 0.25s |
 | Footprint Duration | The amount of time that the footprint stays on the ground for | Time | 10s |
@@ -55,7 +55,7 @@ They Mystic can also see what other players are doing from their POV with the Mi
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Mystic | The percentage probability of the Mystic appearing | Percentage | 0% |
+| Mystic | The percentage probability of the Mystic appearing | Percentage | 50% |
 | Mind Vision Cooldown | The cooldown of the Mystic's Mind Vision ability | Time | 25s |
 | Mind Vision Duration | The duration of the Mystic's Mind Vision ability | Time | 10s |
 | Arrow Duration | The duration of the arrows pointing to the bodies | Time | 1s |
@@ -70,7 +70,7 @@ The Priest also has the Sancitfy ability which creates an area where no interact
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Priest | The percentage probability of the Priest appearing | Percentage | 0% |
+| Priest | The percentage probability of the Priest appearing | Percentage | 50% |
 | Confess Cooldown | The Cooldown of the Priests's Confess button | Time | 25s |
 | Crewmate Killing show up as Evil | Crewmate Killing roles show up as Red | Toggle | False |
 | Neutral Benign show up as Evil | Neutral Benign roles show up as Red | Toggle | False |
@@ -91,7 +91,7 @@ However, when they only have a single task left, the Impostors get an arrow poin
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Snitch | The percentage probability of the Snitch appearing | Percentage | 0% |
+| Snitch | The percentage probability of the Snitch appearing | Percentage | 50% |
 | Snitch Sees Neutral Roles | Whether the Snitch also Reveals Neutral Roles | Toggle | False |
 | Tasks Remaining When Revealed | The number of tasks remaining when the Snitch is revealed to Impostors | Number | 1 |
 | Snitch Sees Impostors in Meetings | Whether the Snitch sees the Impostor's names red in Meetings | Toggle | True |
@@ -106,7 +106,7 @@ The Spy can also vent, and has a lighter ability that temporarily increases thei
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Spy | The percentage probability of the Spy appearing | Percentage | 0% |
+| Spy | The percentage probability of the Spy appearing | Percentage | 50% |
 | Spy Vent | Spy Can Vent | Toggle | True |
 | Admin Table Charges | The number of times the Spy can view the admin table | Number | 5 |
 | Admin Table Duration | The duration of one admin table charge | Time | 10s |
@@ -124,7 +124,7 @@ The Trapper can also place traps on vents which roots the player who triggered i
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Trapper | The percentage probability of the Trapper appearing | Percentage | 0% |
+| Trapper | The percentage probability of the Trapper appearing | Percentage | 50% |
 | Trap Cooldown | The cooldown on the Trapper's trap ability | Time | 25s |
 | Maximum Number of Traps Per Game | The number of traps they can place in a game | Number | 5 |
 | Trap Size | The size of each trap | Factor | 1x |
@@ -144,7 +144,7 @@ During meetings, the Sheriff can choose to kill someone by guessing their role, 
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Sheriff | The percentage probability of the Sheriff appearing | Percentage | 0% |
+| Sheriff | The percentage probability of the Sheriff appearing | Percentage | 50% |
 | Misfire Kills Crewmate | Whether the other player is killed if the Sheriff Misfires | Toggle | False |
 | Can Kill Neutral | Whether the Sheriff is able to kill any Neutral bad guy | Toggle | False |
 | Kill Cooldown | The cooldown on the Sheriff's kill button | Time | 25s |
@@ -175,7 +175,7 @@ Handcuffs disable:
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Deputy | The percentage probability of the Deputy appearing | Percentage | 0% |
+| Deputy | The percentage probability of the Deputy appearing | Percentage | 50% |
 | Sheriff And Deputy Know Each Other | Sheriff And Deputy Know Each Other | Toggle | True |
 | Handcuff Cooldown | Handcuff Cooldown | Time | 30s |
 | Handcuff Duration | Handcuff Duration | Time | 15s |
@@ -191,7 +191,7 @@ The veteran can also vent and if attacked while in a vent the perpetrator is kil
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Veteran | The percentage probability of the Veteran appearing | Percentage | 0% |
+| Veteran | The percentage probability of the Veteran appearing | Percentage | 50% |
 | Can Be Killed On Alert | Whether the Veteran dies when someone tries to kill them when they're on alert | Toggle | False |
 | Alert Cooldown | The cooldown on the Veteran's alert button. | Time | 5s |
 | Alert Duration | The duration of the alert | Time | 25s |
@@ -208,7 +208,7 @@ If the Vigilante is voted off they actually survive and spawn in a random vent w
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Vigilante | The percentage probability of the Vigilante appearing | Percentage | 0% |
+| Vigilante | The percentage probability of the Vigilante appearing | Percentage | 50% |
 | Kill Cooldown | The cooldown on the Vigilante's kill button | Time | 25s |
 | Arrow Update Interval | The time it takes for the arrow to update to the new location of the tracked player | Time | 5s |
 | Track Cooldown | The cooldown on the Tracker's track button | Time | 25s |
@@ -226,7 +226,7 @@ If there is a Altruist in the game, there can't be a Vulture, Janitor or Necroma
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Altruist | The percentage probability of the Altruist appearing | Percentage | 0% |
+| Altruist | The percentage probability of the Altruist appearing | Percentage | 50% |
 | Revive Duration | The time it takes for the Altruist to revive a dead body | Time | 10s |
 | Target's body disappears on beginning of revive | Whether the dead body of the player the Altruist is reviving disappears upon revival | Toggle | False |
 | Revive Charges | The number of times you can revive players before you die | Number | 3 |
@@ -242,7 +242,7 @@ A report can contain the name of the killer or the color type (Darker/Lighter)
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Medic | The percentage probability of the Medic appearing | Percentage | 0% |
+| Medic | The percentage probability of the Medic appearing | Percentage | 50% |
 | Show Shielded Player | Who should be able to see who is Shielded | Self / Medic / Self + Medic / Everyone | Self |
 | Who Gets Murder Attempt Indicator | Who will receive an indicator when someone tries to Kill them | Medic / Shielded / Everyone / Nobody | Medic |
 | ShowShieldActivated | Shield Will Be Activated | Instantly / Instantly, Visible After Meeting / After Meeting | Instantly |
@@ -262,7 +262,7 @@ They can use vents to get across the map easily, and can seal them up too so noo
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Engineer | The percentage probability of the Engineer appearing | Percentage | 0% |
+| Engineer | The percentage probability of the Engineer appearing | Percentage | 50% |
 | Engineer Fix Limit | Number of times a fix can be used per round or game | Number | 1 |
 | Engineer Fix Per | Whether the Engineer can fix 1 sabotage per round or per game | Round / Game | Round |
 | Seal Vent Cooldown | The cooldown of the Engineer's Seal Vent button | Time | 10s |
@@ -280,7 +280,7 @@ Regardless of if everyone has voted or not the Mayor can dump all their votes on
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Mayor | The percentage probability of the Mayor appearing | Percentage | 0% |
+| Mayor | The percentage probability of the Mayor appearing | Percentage | 50% |
 | Initial Mayor Vote Bank | The number of votes in the Vote Bank at the start of a game | Number | 1 |
 | Votes Show Anonymous | Whether the Mayor's extra votes will show up anonymously | Toggle | False |
 
@@ -295,7 +295,7 @@ After a meeting the Medium can view the souls of the dead and can ask them for m
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Medium | The percentage probability of the Medium appearing | Percentage | 0% |
+| Medium | The percentage probability of the Medium appearing | Percentage | 50% |
 | Mediate Cooldown | The cooldown of the Medium's Mediate button | Time | 10s |
 | Reveal Appearance of Mediate Target | Whether the Ghosts will show as themselves, or camouflaged | Toggle | True |
 | Reveal the Medium to the Mediate Target | Whether the ghosts can see that the Medium is the Medium | Toggle | True |
@@ -313,7 +313,7 @@ If enabled, the Time Lord can't use Vitals to make things more balanced.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Time Lord | The percentage probability of the Time Lord appearing | Percentage | 0% |
+| Time Lord | The percentage probability of the Time Lord appearing | Percentage | 50% |
 | Revive During Rewind | Whether the Time Lord revives dead players when rewinding | Toggle | False |
 | Rewind Duration | How far the rewind goes back in time | Time | 2s |
 | Rewind Cooldown | The cooldown of the Time Lord's Rewind button | Time | 25s |
@@ -330,7 +330,7 @@ Players who have been transported are alerted with a blue flash on their screen.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Transporter | The percentage probability of the Transporter appearing | Percentage | 0% |
+| Transporter | The percentage probability of the Transporter appearing | Percentage | 50% |
 | Transport Cooldown | The cooldown of the Transporter's transport ability | Time | 25s |
 | Max Uses | The amount of times the Transport ability can be used | Number | 5 |
 | Transporter can use Vitals | Whether the Transporter has the ability to use Vitals | Toggle | False |
@@ -345,7 +345,7 @@ with an option to also kill the attacker.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Bodyguard | The percentage probability of the Bodyguard appearing | Percentage | 0% |
+| Bodyguard | The percentage probability of the Bodyguard appearing | Percentage | 50% |
 | Guard Reset After Meeting | Guard Resets After Meeting | Toggle | False |
 | Kills Attacker On Guard | Kills Attacker on Guard | Toggle | False |
 
@@ -361,7 +361,7 @@ They can choose to use each dead players as many times as they wish.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Imitator | The percentage probability of the Imitator appearing | Percentage | 0% |
+| Imitator | The percentage probability of the Imitator appearing | Percentage | 50% |
 
 -----------------------
 ## Tank
@@ -376,7 +376,7 @@ Players taunted only reset if the Tank uses their Taunt ability again.\
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Tank | The percentage probability of the Tank appearing | Percentage | 0% |
+| Tank | The percentage probability of the Tank appearing | Percentage | 50% |
 | Taunt Cooldown | The cooldown of the Tank's Taunt ability | Time | 25s |
 | Taunt Radius | The area of effect size when taunting | Factor | 1x |
 | Max Taunt Count | The number of players that can be taunted at any one time | Number | 1 |

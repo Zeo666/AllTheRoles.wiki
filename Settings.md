@@ -141,4 +141,4 @@ If they guess wrong, they die instead.
 | Assassin Can Guess Lovers  | Whether the Assassin can Guess Lovers | Toggle | True |
 | Assassin Can Guess After Voting  | Whether the Assassin can Guess after voting | Toggle | True |
 | Assassinate Snitch via Crewmate Guess  | Whether the Assassin can kill the Snitch by Guessing Crewmate | Toggle | False |
-| Show Guess Info In Ghost Chat | Assassinate Info Visible In Ghost Chat | Toggle | True |
+| Show Guess Info In Ghost Chat | Assassinate Info Visible In Ghost Chat | Toggle | True 

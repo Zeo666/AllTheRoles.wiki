@@ -5,7 +5,7 @@ Killing the Bait makes the killer auto self-report.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Bait | The percentage probability of the Bait appearing | Percentage | 0% |
+| Bait | The percentage probability of the Bait appearing | Percentage | 50% |
 | Bait Minimum Delay | The minimum time the killer of the Bait reports the body | Time | 0s |
 | Bait Maximum Delay | The maximum time the killer of the Bait reports the body | Time | 1s |
 
@@ -17,7 +17,7 @@ Killing the Diseased triples the killer's Kill cooldown.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Diseased | The percentage probability of the Diseased appearing | Percentage | 0% |
+| Diseased | The percentage probability of the Diseased appearing | Percentage | 50% |
 | Kill Multiplier | How much the Kill Cooldown of the Impostor is increased by | Factor | 3x |
 
 -----------------------
@@ -28,7 +28,7 @@ The Torch's vision doesn't get reduced when the lights are sabotaged.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Torch | The percentage probability of the Torch appearing | Percentage | 0% |
+| Torch | The percentage probability of the Torch appearing | Percentage | 50% |
 
 -----------------------
 ## Multitasker
@@ -38,7 +38,7 @@ A player with this modifier can see through all task, consoles and door minigame
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Multitasker | The percentage probability of the Multitasker appearing | Percentage | 0% |
+| Multitasker | The percentage probability of the Multitasker appearing | Percentage | 50% |
 | Multitasker Alpha | The percentage opacity of all minigames | Percentage | 50% |
 
 -----------------------
@@ -49,7 +49,7 @@ The Blind's report button does not light up.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Blind | The percentage probability of the Blind appearing | Percentage | 0% |
+| Blind | The percentage probability of the Blind appearing | Percentage | 50% |
 
 -----------------------
 ## Swapper
@@ -60,7 +60,7 @@ All the votes for the first player will instead be counted towards the second pl
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Swapper | The percentage probability of the Swapper appearing | Percentage | 0% |
+| Swapper | The percentage probability of the Swapper appearing | Percentage | 50% |
 | Swapper Can Button | Whether the Swapper Can Press the Button | Toggle | True |
 | Swap After Voting | Swapper Can Swap After Voting | Toggle | True |
 
@@ -72,7 +72,7 @@ The Drunk's controls are inverted.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Drunk | The percentage probability of the Drunk appearing | Percentage | 0% |
+| Drunk | The percentage probability of the Drunk appearing | Percentage | 50% |
 | Round Limit | The number of rounds the drunk affect lasts for | Number | 2 |
 
 -----------------------
@@ -84,7 +84,7 @@ They have the same amount of meetings as a regular player.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Button Barry | The percentage probability of Button Barry appearing | Percentage | 0% |
+| Button Barry | The percentage probability of Button Barry appearing | Percentage | 50% |
 | Enabled After Round | The button can only be used after this number of rounds | Number | 2 |
 
 -----------------------
@@ -95,7 +95,7 @@ The Flash travels at twice the speed of a normal player.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Flash | The percentage probability of the Flash appearing | Percentage | 0% |
+| Flash | The percentage probability of the Flash appearing | Percentage | 50% |
 | Speed | How fast the Flash moves in comparison to normal | Factor | 1.25x |
 
 -----------------------
@@ -106,7 +106,7 @@ The Giant is a gigantic Crewmate, that has a decreased walk speed.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Giant | The percentage probability of the Giant appearing | Percentage | 0% |
+| Giant | The percentage probability of the Giant appearing | Percentage | 50% |
 | Speed | How fast the Giant moves in comparison to normal | Factor | 0.75x |
 
 -----------------------
@@ -128,7 +128,7 @@ If Avenger Activate Time is set to "After Meeting" the Avenger will spawn in a r
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Lovers | The percentage probability of the Lovers appearing | Percentage | 0% |
+| Lovers | The percentage probability of the Lovers appearing | Percentage | 50% |
 | Both Lovers Die | Whether the other Lover automatically dies if the other does | Toggle | True |
 | Loving Impostor Probability | The chances of one lover being an Impostor | Percentage | 20% |
 | Neutral Roles Can Be Lovers | Whether a Lover can be a Neutral Role | Toggle | True |
@@ -147,7 +147,7 @@ During meetings the Sleuth can see the roles of all players in which they've rep
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Sleuth | The percentage probability of the Sleuth appearing | Percentage | 0% |
+| Sleuth | The percentage probability of the Sleuth appearing | Percentage | 50% |
 
 -----------------------
 ## Tiebreaker
@@ -159,7 +159,7 @@ If the Tiebreaker is the Mayor, it applies to the Mayor's __first__ vote.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Tiebreaker | The percentage probability of the Tiebreaker appearing | Percentage | 0% |
+| Tiebreaker | The percentage probability of the Tiebreaker appearing | Percentage | 50% |
 
 -----------------------
 ## Bloody
@@ -170,7 +170,7 @@ Neutral or Crewmate roles can have this Modifier.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Bloody | The percentage probability of the Bloody appearing | Percentage | 0% |
+| Bloody | The percentage probability of the Bloody appearing | Percentage | 50% |
 | Trail duration | The time before a blood splatter fades away | Time | 10s |
 
 -----------------------
@@ -187,7 +187,7 @@ Teams:
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| VIP | The percentage probability of the VIP appearing | Percentage | 0% |
+| VIP | The percentage probability of the VIP appearing | Percentage | 50% |
 
 -----------------------
 ## Indomitable
@@ -198,7 +198,7 @@ A screen flash will indicate to both the assassin and the player when it has bee
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Indomitable | The percentage probability of the Indomitable appearing | Percentage | 0% |
+| Indomitable | The percentage probability of the Indomitable appearing | Percentage | 50% |
 
 -----------------------
 ## Radar
@@ -208,7 +208,7 @@ A player with this modifier has an arrow pointing to the closest player.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Radar | The percentage probability of the Radar appearing | Percentage | 0% |
+| Radar | The percentage probability of the Radar appearing | Percentage | 50% |
 
 -----------------------
 ## Mini
@@ -235,7 +235,7 @@ The Mini cannot be killed until it turns 18 years old, however it can be voted o
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Mini | The percentage probability of the Mini appearing | Percentage | 0% |
+| Mini | The percentage probability of the Mini appearing | Percentage | 50% |
 | Mini Grows Up In Meeting | Whether the mini grows up during a meeting | Toggle | False |
 
 -----------------------
@@ -249,7 +249,7 @@ The Chameleon becomes (partially or fully) invisible when standing still for x-s
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Chameleon | The percentage probability of the Chameleon appearing | Percentage | 0% |
+| Chameleon | The percentage probability of the Chameleon appearing | Percentage | 50% |
 | Time Until Fading Starts | Time Until Fading Starts | Time | 3s |
 | Fade Duration | Fade Duration | Time | 1s |
 | Minimum Visibility | Minimum Visibility | Factor | 0% |
@@ -263,7 +263,7 @@ However if anyone else arrives within the radius of the kill the body is reporte
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Professional | The percentage probability of Professional appearing | Percentage | 0% |
+| Professional | The percentage probability of Professional appearing | Percentage | 50% |
 
 -----------------------
 ## Disperser
@@ -273,7 +273,7 @@ Disperser is a button modifier that gives the impostors the ability to teleport 
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Disperser | The percentage probability of Disperser appearing | Percentage | 0% |
+| Disperser | The percentage probability of Disperser appearing | Percentage | 50% |
 
 -----------------------
 ## Underdog
@@ -284,7 +284,7 @@ When they are the only remaining Impostor, they will have their kill cooldown sh
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Underdog | The percentage probability of Underdog appearing | Percentage | 0% |
+| Underdog | The percentage probability of Underdog appearing | Percentage | 50% |
 | Kill Cooldown Bonus | The amount of time added or removed from the Underdog's Kill Cooldown | Time | 5s |
 | Increased Kill Cooldown | Whether the Underdog's Kill Cooldown is Increased when 2+ Imps are alive | Toggle | True |
 
@@ -298,7 +298,7 @@ and can no longer guess the person who they guessed wrong for the remainder of t
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Double Shot | The percentage probability of Double Shot appearing | Percentage | 0% |
+| Double Shot | The percentage probability of Double Shot appearing | Percentage | 50% |
 
 -----------------------
 ## Ruthless
@@ -309,7 +309,7 @@ The impostor will still die if the Veteran is on alert.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Ruthless | The percentage probability of Ruthless appearing | Percentage | 0% |
+| Ruthless | The percentage probability of Ruthless appearing | Percentage | 50% |
 
 -----------------------
 ## Confuse
@@ -322,6 +322,6 @@ Confuse is a button modifier that allows the impostor to reverse all the crewmat
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Confuse | The percentage probability of Confuse appearing | Percentage | 0% |
+| Confuse | The percentage probability of Confuse appearing | Percentage | 50% |
 | Confuse Cooldown | The cooldown of the Confuse ability | Time | 30s |
 | Confuse Duration | The duration of the Confuse ability | Time | 5s |

@@ -8,7 +8,7 @@ If the Amnesiac doesn't remember a role once the minimum amount of crew are aliv
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Amnesiac | The percentage probability of the Amnesiac appearing | Percentage | 0% |
+| Amnesiac | The percentage probability of the Amnesiac appearing | Percentage | 50% |
 | Amnesiac Gets Arrows | Whether the Amnesiac has arrows pointing to dead bodies | Toggle | False |
 | Arrow Appear Delay | The delay of the arrows appearing after the person died | Time | 5s |
 | Latest Turn Into Shifter | Minimum People Alive When Amnesiac Turns Into Shifter | Number | 5 |
@@ -22,7 +22,7 @@ If their target loses, they lose.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Guardian Angel | The percentage probability of the Guardian Angel appearing | Percentage | 0% |
+| Guardian Angel | The percentage probability of the Guardian Angel appearing | Percentage | 50% |
 | Protect Cooldown | The cooldown of the Guardian Angel's Protect button | Time | 25s |
 | Protect Duration | How long The Guardian Angel's Protect lasts | Time | 10s |
 | Kill Cooldown Reset on Attack | The attackers kill cooldown after they attacked the protected target | Time | 2.5s |
@@ -44,7 +44,7 @@ If the killer fires the "Blank", shields (e.g. Medic shield or Time Master shiel
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Survivor | The percentage probability of the Survivor appearing | Percentage | 0% |
+| Survivor | The percentage probability of the Survivor appearing | Percentage | 50% |
 | Vest Cooldown | The cooldown of the Survivor's Vest button | Time | 25s |
 | Vest Duration | How long The Survivor's Vest lasts | Time | 10s |
 | Kill Cooldown Reset on Attack | The attackers kill cooldown after they attacked the veste Survivor | Time | 2.5s |
@@ -61,7 +61,7 @@ However, the Jester does not win if the Crewmates, Impostors or another Neutral 
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Jester | The percentage probability of the Jester appearing | Percentage | 0% |
+| Jester | The percentage probability of the Jester appearing | Percentage | 50% |
 | Can Button | Whether the Jester Can Press the Button | Toggle | True |
 | Has Impostor Vision | Jester Has Impostor Vision | Toggle | True |
 | Can Vent | Whether the Jester Can Vent | Toggle | False |
@@ -75,7 +75,7 @@ If that player gets voted out, they win the game.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Executioner | The percentage probability of the Executioner appearing | Percentage | 0% |
+| Executioner | The percentage probability of the Executioner appearing | Percentage | 50% |
 | Executioner becomes on Target Dead | Which role the Executioner becomes when their target dies | Crewmate / Amnesiac / Survivor / Jester | Crewmate |
 | Can Button | Whether the Executioner Can Press the Button | Toggle | True |
 
@@ -87,7 +87,7 @@ They become half-invisible when they die and have to complete all their tasks wi
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Phantom | The percentage probability of the Phantom appearing | Percentage | 0% |
+| Phantom | The percentage probability of the Phantom appearing | Percentage | 50% |
 | When Phantom Can Be Clicked | The amount of tasks remaining when the Phantom Can Be Clicked | Number | 5 |
 
 -----------------------
@@ -100,7 +100,7 @@ When all players have been ignited the Arsonist wins.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Arsonist | The percentage probability of the Arsonist appearing | Percentage | 0% |
+| Arsonist | The percentage probability of the Arsonist appearing | Percentage | 50% |
 | Douse Cooldown | The cooldown of the Arsonist's Douse button | Time | 25s |
 | Douse Duration | The time that you need to stay next to a target in order to douse them | Time | 1s |
 | Douse Radius | The size of the Douse | Factor | 1x |
@@ -120,7 +120,7 @@ The Plaguebearer or Pestilence needs to be the last killer alive to win the game
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Plaguebearer | The percentage probability of the Plaguebearer appearing | Percentage | 0% |
+| Plaguebearer | The percentage probability of the Plaguebearer appearing | Percentage | 50% |
 | Infect Cooldown | The cooldown of the Plaguebearer's Infect button | Time | 25s |
 | Pestilence Kill Cooldown | The cooldown of the Pestilence's Kill button | Time | 25s |
 | Pestilence Can Vent | Whether the Pestilence can Vent | Toggle | False |
@@ -136,7 +136,7 @@ The Glitch can Mimic someone, which results in them looking exactly like the oth
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Glitch | The percentage probability of The Glitch appearing | Percentage | 0% |
+| Glitch | The percentage probability of The Glitch appearing | Percentage | 50% |
 | Kill Cooldown | The cooldown of the Glitch's Kill button | Time | 30s |
 | Mimic Cooldown | The cooldown of The Glitch's Mimic button | Time | 30s |
 | Mimic Duration | How long The Glitch can Mimic a player | Time | 10s |
@@ -153,7 +153,7 @@ The Juggernaut's aim is to kill everyone and be the last person standing.\
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Juggernaut | The percentage probability of Juggernaut appearing | Percentage | 0% |
+| Juggernaut | The percentage probability of Juggernaut appearing | Percentage | 50% |
 | Kill Cooldown | The cooldown of the Juggernaut's Kill button | Time | 25s |
 | Kill Cooldown Reduction | The cooldown reduction of the Juggernaut's Kill button after a kill is made | Time | 5s |
 | Can Vent | Whether the Juggernaut can Vent | Toggle | False |
@@ -169,7 +169,7 @@ The Werewolf needs to be the last killer alive to win the game.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Werewolf | The percentage probability of the Werewolf appearing | Percentage | 0% |
+| Werewolf | The percentage probability of the Werewolf appearing | Percentage | 50% |
 | Rampage Cooldown | The cooldown of the Werewolf's Rampage button | Time | 25s |
 | Rampage Duration | The duration of the Werewolf's Rampage | Time | 25s |
 | Rampage Kill Cooldown | The cooldown of the Werewolf's Kill button | Time | 10s |
@@ -197,7 +197,7 @@ How the Lawyer wins:
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Lawyer | The percentage probability of the Lawyer appearing | Percentage | 0% |
+| Lawyer | The percentage probability of the Lawyer appearing | Percentage | 50% |
 | Target Can Be The Jester | Where the Lawyer can have a Jester as their client| Toggle | True |
 | Lawyer Becomes On Target Dead | Lawyer Becomes On Target Dead | Crew / Amnesiac / Survivor / Jester  | Crew |
 | Lawyer Vision | Lawyer vision multiplier | Factor | 1x |
@@ -212,7 +212,7 @@ If there is a Vulture in the game, there can't be a Altruist, Janitor or Necroma
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Vulture | The percentage probability of the Vulture appearing | Percentage | 0% |
+| Vulture | The percentage probability of the Vulture appearing | Percentage | 50% |
 | Devour Cooldown | Devour Cooldown | Time | 25 |
 | Number Of Corpses Needed To Be Eaten | Corpes needed to be eaten to win the game | Number | 3 |
 | Can Vent | Whether the Vulture can use vents | Toggle | True |
@@ -226,7 +226,7 @@ If they try to steal an Impostor role however they will be killed.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Shifter | The percentage probability of the Shifter appearing | Percentage | 0% |
+| Shifter | The percentage probability of the Shifter appearing | Percentage | 50% |
 | Shifter Cooldown | Shifter Cooldown | Time | 30s |
 | Shifter Who Shifts | Who gets the Shifter role on Shift | NoImps / RegCrew / Nobody | NoImps |
 | Shift Modifiers | Modifiers included on Shift | Toggle | True |
@@ -266,7 +266,7 @@ If both Impostors and Jackals are in the game, the game continues even if all Cr
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Jackal | The percentage probability of the Jackal appearing | Percentage | 0% |
+| Jackal | The percentage probability of the Jackal appearing | Percentage | 50% |
 | Kill Cooldown | Kill cooldown | Time | 25s |
 | Jackal and Sidekick have Impostor vision | Where the Jackal has Impostor vision | Toggle | True |
 | Can Vent | Where the Jackal can use vents | Toggle | True |
@@ -301,7 +301,7 @@ and get them to kill for them or they die themselves when the timer ends.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Bomber | The percentage probability of the Bomber appearing | Percentage | 0% |
+| Bomber | The percentage probability of the Bomber appearing | Percentage | 50% |
 | Place Bomb Cooldown | The plant bomb cooldown | Time | 25s |
 | Place Bomb Timer Delay | The time is takes for the bomb victim to find out they have a bomb on them | Time | 5s |
 | Bomb Timer | The time it takes for the bomb to explodes | Time | 20s |
@@ -317,7 +317,7 @@ To win the Joker must get a number of those decoys killed to win.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Joker | The percentage probability of the Joker appearing | Percentage | 0% |
+| Joker | The percentage probability of the Joker appearing | Percentage | 50% |
 | Decoy Cooldown | The cooldown of the Joker's Decoy ability | Time | 25s |
 | Number Of Decoys Needed To Be Killed | Decoys needed to be killed to win the game | Number | 3 |
 
@@ -330,7 +330,7 @@ Fake dead bodies can be cleared by the crew by standing next to them for 5 secon
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Poltergeist | The percentage probability of the Poltergeist appearing | Percentage | 0% |
+| Poltergeist | The percentage probability of the Poltergeist appearing | Percentage | 50% |
 | Prank Cooldown | The cooldown for using the Poltergeist's Prank ability | Time | 25s |
 | Number Of Bodies Needed To Be Reported | Dead Bodies needed to be reported to win the game | Number | 3 |
 
@@ -343,7 +343,7 @@ To win the Doomsayer must correctly guess the required number of roles.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Doomsayer | The percentage probability of the Doomsayer appearing | Percentage | 0% |
+| Doomsayer | The percentage probability of the Doomsayer appearing | Percentage | 50% |
 | Observe Cooldown | The cooldown for using the Doomsayer's Observe ability | Time | 25s |
 | Number Of Guesses Needed | Correct assasination guesses needed to win the game | Number | 3 |
 
@@ -361,7 +361,7 @@ The Famine has the ability to speed up a players starvation by one round.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Baker | The percentage probability of the Baker appearing | Percentage | 0% |
+| Baker | The percentage probability of the Baker appearing | Percentage | 50% |
 | Bread Cooldown | The cooldown of the Baker's bread ability | Time | 25s |
 | Bread Count | The number of players to have bread that begins the Famine | Number | 3 |
 | Famine Starve Cooldown | The cooldown of the Famine's Starve ability | Time | 25s |
@@ -382,7 +382,7 @@ The Berserker or War needs to be the last killer alive to win the game.
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Berserker | The percentage probability of the Berserker appearing | Percentage | 0% |
+| Berserker | The percentage probability of the Berserker appearing | Percentage | 50% |
 | Kill Cooldown | The cooldown of the Berserker's kill ability | Time | 25s |
 | Berserk Cooldown | The cooldown of the Berserker's berserk ability | Time | 25s |
 | Berserk Duration | The duration of the Berserker's berserk ability | Time | 10s |
@@ -398,6 +398,6 @@ If the Pelican is killed before a meeting is called, any players currently swall
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Pelican | The percentage probability of the Pelican appearing | Percentage | 0% |
+| Pelican | The percentage probability of the Pelican appearing | Percentage | 50% |
 | Devour Cooldown | The cooldown of the Pelican's devour ability | Time | 25s |
 | Can Vent | Whether the Pelican can Vent | Toggle | False |
