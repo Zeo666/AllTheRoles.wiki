@@ -95,6 +95,7 @@ They become half-invisible when they die and have to complete all their tasks wi
 The Arsonist is a Neutral role with its own win condition.\
 They have two abilities, one is to douse other players with gasoline.\
 The other is to ingite all doused players.\
+When all players have been ignited the Arsonist wins.
 
 **Game Options**
 | Name | Description | Type | Default |
@@ -183,7 +184,7 @@ The Lawyer needs their client to win in order to win the game.\
 Their client doesn't know that it is their client.\
 If their client gets voted out, the Lawyer dies with the client.\
 If their client dies, the Lawyer changes their role and becomes a different role (based on settings), which has a different goal to win the game.\
-During a meeting the Lawyer can use their protection ability to prevent that player from being assassinate.\
+During a meeting the Lawyer can use their protection ability on players to prevent them from being assassinate.\
 \
 How the Lawyer wins:
 - Lawyer dead/alive, client alive and client wins: The Lawyer wins together with the team of the client.
@@ -207,7 +208,7 @@ How the Lawyer wins:
 The Vulture does not have any tasks, they have to win the game as a solo.\
 The Vulture is a neutral role that must eat a specified number of corpses (depending on the options) in order to win.\
 Depending on the options, when a player dies, the Vulture gets an arrow pointing to the corpse.\
-If there is a Vulture in the game, there can't be a Cleaner.
+If there is a Vulture in the game, there can't be a Altruist, Janitor or Necromancer.
 
 **Game Options**
 | Name | Description | Type | Default |
@@ -220,7 +221,8 @@ If there is a Vulture in the game, there can't be a Cleaner.
 
 -----------------------
 ## Shifter
-The shifter is a Neutral role that can steal another players role. If they try to steal an Impostor role however they will be killed.
+The shifter is a Neutral role that can steal another players role.\
+If they try to steal an Impostor role however they will be killed.
 
 **Game Options**
 | Name | Description | Type | Default |
@@ -294,7 +296,7 @@ Upon the death of the Jackal (depending on the options), they might get promoted
 
 -----------------------
 ## Bomber
-The Bomber is a Neutral role that can plant bombs on other players\
+The Bomber is a Neutral role that can plant bombs on other players.\
 and get them to kill for them or they die themselves when the timer ends.
 
 **Game Options**
@@ -348,7 +350,8 @@ To win the Doomsayer must correctly guess the required number of roles.
 
 -----------------------
 ## Baker
-The Baker is a Neutral role with the ability to give Bread to other players.\
+The Baker is a Neutral role with its own win condition, as well as an ability to transform into another role.\
+The Baker has the ability to give Bread to other players.\
 When enough players have been given Bread, the Baker becomes Famine.\
 If less than 3 players are alive and they have not yet transformed, the Baker will die of starvation.\
 All players without Bread will die of starvation the round after Famine transforms.\ 
@@ -368,8 +371,9 @@ The Famine has the ability to speed up a players starvation by one round.
 
 -----------------------
 ## Berserker
-The Berserker is a Neutral role with the ability to kill other players.\
-After the first kill the Berserkers kill cooldown is halved.\
+The Berserker is a Neutral role with its own win condition, as well as an ability to transform into another role.\
+The Beserker has the ability to kill.\
+After the first kill the Berserker's kill cooldown is halved.\
 After the second kill the Berserker gains the Berserk ability which causes any player who interacts with them to die.\
 When 3 players have been killed, the Berserker becomes War.\
 War is an unkillable force which can only be killed by being voted out.\

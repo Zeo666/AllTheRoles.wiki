@@ -1,8 +1,6 @@
 ## Grenadier
-
 The Grenadier is an Impostor that can throw smoke grenades.\
-During the game, the Grenadier has the option to throw down a smoke grenade which blinds crewmates so they can't see.\
-However, a sabotage and a smoke grenade can not be active at the same time.
+During the game, the Grenadier has the option to throw down a smoke grenade which blinds crewmates so they can't see.
 
 **Game Options**
 | Name | Description | Type | Default |
@@ -16,7 +14,6 @@ However, a sabotage and a smoke grenade can not be active at the same time.
 
 -----------------------
 ## Morphling
-
 The Morphling is an Impostor that can Morph into another player.\
 At the beginning of the game and after every meeting, they can choose someone to Sample.\
 They can then Morph into that person at any time for a limited amount of time.
@@ -31,7 +28,6 @@ They can then Morph into that person at any time for a limited amount of time.
 
 -----------------------
 ## Swooper
-
 The Swooper is an Impostor that can temporarily turn invisible.
 
 **Game Options**
@@ -44,7 +40,6 @@ The Swooper is an Impostor that can temporarily turn invisible.
 
 -----------------------
 ## Poisoner
-
 The Poisoner is an Impostor who has to poison another play instead of kill.\
 When they poison a player, the poisoned player dies either upon the start of the next meeting or after a set duration.
 
@@ -58,7 +53,6 @@ When they poison a player, the poisoned player dies either upon the start of the
 
 -----------------------
 ## Traitor
-
 If all Impostors die before a certain point in the game, a random crewmate is selected to become the Traitor.\
 The Traitor has no additional abilities and their job is simply to avenge the dead Impostors.\
 Once this player has turned into the Traitor their alliance sits with the Impostors.
@@ -72,7 +66,6 @@ Once this player has turned into the Traitor their alliance sits with the Impost
 
 -----------------------
 ## Blackmailer
-
 The Blackmailer is an Impostor that can silence people in meetings.\
 During each round, the Blackmailer can go up to someone and blackmail them.\
 This prevents the blackmailed person from speaking during the next meeting.
@@ -85,9 +78,9 @@ This prevents the blackmailed person from speaking during the next meeting.
 
 -----------------------
 ## Janitor
-
 The Janitor is an Impostor that can clean up bodies.\
 Both their Kill and Clean ability by default have a shared cooldown, meaning they have to choose which one they want to use.
+If there is a Janitor in the game, there can't be a Vulture, Altruist or Necromancer.
 
 **Game Options**
 | Name | Description | Type | Default |
@@ -97,7 +90,6 @@ Both their Kill and Clean ability by default have a shared cooldown, meaning the
 
 -----------------------
 ## Miner
-
 The Miner is an Impostor that can create new vents.\
 These vents only connect to each other, forming a new passway.
 
@@ -109,7 +101,6 @@ These vents only connect to each other, forming a new passway.
 
 -----------------------
 ## Undertaker
-
 The Undertaker is an Impostor that can drag and drop bodies.
 
 **Game Options**
@@ -135,7 +126,6 @@ Everyone then goes grey for a certain period of time, along with their names dis
 
 -----------------------
 ## Bounty Hunter
-
 The Bounty Hunter is an Impostor, that continuously get bounties (the targeted player doesn't get notified).\
 The target of the Bounty Hunter swaps after every meeting and after a configurable amount of time.\
 If the Bounty Hunter kills their target, their kill cooldown will be a lot less than usual.\
@@ -158,7 +148,6 @@ Depending on the options, there'll be an arrow pointing towards the current targ
 
 -----------------------
 ## Warlock
-
 The Warlock is an Impostor, that can curse another player (the cursed player doesn't get notified).\
 If the cursed person stands next to another player, the Warlock is able to kill that player (no matter how far away they are).\
 Performing a kill with the help of a cursed player, will lift the curse and it will result in the Warlock being unable to move for a configurable amount of time.\
@@ -180,7 +169,6 @@ The Warlock can still perform normal kills, but the two buttons share the same c
 
 -----------------------
 ## Witch
-
 The Witch is an Impostor who has the ability to cast a spell on other players.\
 During the next meeting, the spellbound player will be highlighted and they'll die right after the meeting.\
 There are multiple options listed down below with which you can configure to fit your taste.\
@@ -206,7 +194,6 @@ Depending on the options you can choose whether voting the Witch out will save a
 
 -----------------------
 ## Ninja
-
 The Ninja is an Impostor who has the ability to kill another player all over the map.\
 You can mark a player with your ability and by using the ability again, you jump to the position of the marked player and kill it.\
 Depending on the options you know where your marked player is.\
@@ -234,7 +221,6 @@ When performing a ninja ability kill, the ninja can be invisible for some second
 
 -----------------------
 ## Astral
-
 The Astral is an Impostor who can leave their physical form and kill as a ghost,\ 
 however if they do not kill within a certain time frame, they will stay dead.
 
@@ -248,8 +234,8 @@ however if they do not kill within a certain time frame, they will stay dead.
 
 -----------------------
 ## Necromancer
-
-The Necromancer is an Impostor who can raise dead players and make them a Ghoul.
+The Necromancer is an Impostor who can raise dead players and make them a Ghoul.\
+If there is a Necromancer in the game, there can't be a Vulture, Altruist or Janitor.
 
 **Game Options**
 | Name | Description | Type | Default |
@@ -264,7 +250,6 @@ The Necromancer is an Impostor who can raise dead players and make them a Ghoul.
 
 -----------------------
 ## Scorpion
-
 The Scorpion is an Impostor who can mark a player for teleportation and teleport that player to them.
 
 **Game Options**
@@ -277,7 +262,6 @@ The Scorpion is an Impostor who can mark a player for teleportation and teleport
 
 -----------------------
 ## Outlaw
-
 The Outlaw is an Impostor who can kill twice in a row within a certain time frame.
 
 **Game Options**
@@ -290,7 +274,6 @@ The Outlaw is an Impostor who can kill twice in a row within a certain time fram
 
 -----------------------
 ## Banshee
-
 The Banshee is an Impostor ghost role that can scare the living and root them in place.
 
 **Game Options**
@@ -302,7 +285,6 @@ The Banshee is an Impostor ghost role that can scare the living and root them in
 
 -----------------------
 ## Sniper
-
 The Sniper is an Impostor role that can kill players from a distance.
 
 **Game Options**
@@ -315,7 +297,6 @@ The Sniper is an Impostor role that can kill players from a distance.
 
 -----------------------
 ## Possessor
-
 The Possessor is an Impostor role that can take control of players and kill them.
 
 **Game Options**
@@ -330,7 +311,6 @@ The Possessor is an Impostor role that can take control of players and kill them
 
 -----------------------
 ## Vampire
-
 The Vampire is an Impostor role that can only kill when lights are off.\
 To assist in the killing the Vampire has a seperate lights out ability.\
 During lights out the Vampire speeds up, turns black and their name becomes red and shows as "VAMPIRE"
