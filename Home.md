@@ -1,6 +1,6 @@
 ![](https://github.com/Zeo666/AllTheRoles/blob/main/Images/ATR-logo.png?raw=true)
 
-<p align="center"><img src="https://badgen.net/static/AmongUs/2023.7.12/red"> <a href="https://github.com/Zeo666/AllTheRoles/releases/"><img src="https://badgen.net/github/release/Zeo666/AllTheRoles?icon=github"></a></p>
+<p align="center"><img src="https://badgen.net/static/AmongUs/2023.10.24/red"> <a href="https://github.com/Zeo666/AllTheRoles/releases/"><img src="https://badgen.net/github/release/Zeo666/AllTheRoles?icon=github"></a></p>
 
 Welcome to the **All The Roles** Wiki! 
 
