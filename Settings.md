@@ -16,12 +16,15 @@
 
 -----------------------
 ## Draft Settings
+Draft mode is a variation of Classic mode where you're given more agency with regards to your role.\
+Players are assigned a hidden Player #. On your turn, you choose between one of three roles.\
+Alternatively, you can choose Random, which will hide your role from everyone else.
+
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Hide role selections | Hide all role selections for each player | Toggle | False |
 
 -----------------------
-
 ## Killing Only Settings
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
@@ -42,9 +45,7 @@
 | Task Punish Time | Task Punish Time | Time | 10s |
 | All Task Punish Time | All Task Punish Time | Time | 20s |
 | Hunter Vision | Hunter Vision | Factor | 0.4x |
-| Hunted Vision | Hunted Vision | Factor | 0.6x |
 | Hunter Flashlight Size | Hunter Flashlight Size | Factor | 0.35x |
-| Hunted Flashlight Size | Hunted Flashlight Size | Factor | 0.25x |
 | Hunter Final Time Speed | Hunter Final Time Speed | Factor | 1.2x |
 | Hunter Light Cooldown | Hunter Light Cooldown | Time | 25s |
 | Hunter Light Duration | Hunter Light Duration | Time | 5s |
@@ -52,6 +53,8 @@
 | Hunter Admin Duration | Hunter Admin Duration | Time | 10s |
 | Hunter Arrow Cooldown | Hunter Arrow Cooldown | Time | 5s |
 | Hunter Arrow Duration | Hunter Arrow Duration | Time | 5s |
+| Hunted Vision | Hunted Vision | Factor | 0.6x |
+| Hunted Flashlight Size | Hunted Flashlight Size | Factor | 0.25x |
 | Hunted Defense Options | Hunted Defense Options | Shield / Vent / Both | Shield |
 | Hunted Shield Cooldown | Hunted Shield Cooldown | Time | 25 |
 | Hunted Shield Duration | Hunted Shield Duration | Time | 5s |
