@@ -215,7 +215,7 @@ A player with this modifier has an arrow pointing to the closest player.
 **Applied to: All**\
 The Mini's character is smaller and hence visible to everyone in the game.\
 The Mini cannot be killed until it turns 18 years old, however it can be voted out.
-**Impostor/Jackal Mini:**
+**Impostor/Neutral Killer Mini:**
 - While growing up the kill cooldown is doubled. When it's fully grown up its kill cooldown is 2/3 of the default one.
 - If it gets thrown out of the ship, everything is fine.
 
