@@ -22,7 +22,7 @@
 * Fixed: Votes not showing on players in meetings
 * Fixed: Bounty Hunter target icon not visible with a button modifier
 * Fixed: Bounty Hunter target not updating after bounty is collected
-* Fixed: Amensiac remembering a Bounty Hunter and having no player target icon
+* Fixed: Amnesiac remembering a Bounty Hunter and having no player target icon
 * Fixed: Bomber throw bomb button not displaying
 * Fixed: Bomber not jumping to their kill target when they use their kill ability
 * Fixed: Hunter kill button not showing in Hide and Seek
