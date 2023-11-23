@@ -6,15 +6,6 @@
 | Enable Modifiers | Whether modifiers are assigned to players | Toggle | False |
 
 -----------------------
-## Role Settings
-| Name | Description | Type | Default |
-|----------|:-------------:|:------:|:------:|
-| Min Neutral Non-Killing Roles | The minimum number of Neutral non-killing roles a game can have | Number | 1 |
-| Max Neutral Non-Killing Roles | The maximum number of Neutral non-killing roles a game can have | Number | 1 |
-| Min Neutral Killing Roles | The minimum number of Neutral killing roles a game can have | Number | 1 |
-| Max Neutral Killing Roles | The maximum number of Neutral killing roles a game can have | Number | 1 |
-
------------------------
 ## Draft Settings
 Draft mode is a variation of Classic mode where you're given more agency with regards to your role.\
 Players are assigned a hidden Player #. On your turn, you choose between one of three roles.\
@@ -63,6 +54,15 @@ Alternatively, you can choose Random, which will hide your role from everyone el
 | Hunted Vent Charges | Hunted Vent Charges | Number | 3 |
 
 -----------------------
+## Role Settings
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Min Neutral Non-Killing Roles | The minimum number of Neutral non-killing roles a game can have | Number | 1 |
+| Max Neutral Non-Killing Roles | The maximum number of Neutral non-killing roles a game can have | Number | 1 |
+| Min Neutral Killing Roles | The minimum number of Neutral killing roles a game can have | Number | 1 |
+| Max Neutral Killing Roles | The maximum number of Neutral killing roles a game can have | Number | 1 |
+
+-----------------------
 ## Custom Game Settings
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
@@ -77,8 +77,10 @@ Alternatively, you can choose Random, which will hide your role from everyone el
 | Hide Obstructed Player Names | Whether players can see other player names through walls | Toggle | False |
 | No Cameras First Round | Whether cameras are disabled in the first round | Toggle | False |
 | Tasks To Unlock Cameras | Number of tasks needed to be completed before cameras can be used | Number | 0 |
-| Random Spawns | Players will spawn at random points in the map at the start of a game | Toggle | False |
+| Random Spawns | Players will spawn at random points in the map at the start of a game | No / Always / Only At Start | No |
 | Ghost Speed | The speed at which dead players can travel | Factor | 1.5x |
+| Game Start Cooldown | The cooldown for all roles at the start of the game (greater than 0 to enable) | Time | 10s |
+| Meeting End Cooldown | The cooldown for all roles after a meeting (greater than 0 to enable) | Time | 0s |
 
 -----------------------
 ## Map Settings

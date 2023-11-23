@@ -1,3 +1,35 @@
+## v0.11.7 BETA
+* Added: "Game Start Cooldown" game setting
+* Added: "Meeting End Cooldown" game setting
+* Added: 4 new colours (Darkness, Royal Green, Ocean & Navy)
+* Added: Pelican & Berserker to "Killing Only" game mode
+* Changed: "Random Spawn" game setting can be set to occur even after meetings
+* Changed: Colours in colour selection is auto sorted from light to dark
+* Changed: On/Off game settings text has been colourised
+* Changed: Giant and Mini modifiers won't be assigned to players when The Fungle map is selected (Temporary)
+* Changed: Several role based min/max game settings modified 
+* Fixed: Players getting duplicate tasks
+* Fixed: Crewmates not being able to win by completing all tasks
+* Fixed: Spy not being able to vent or zipline properly and walking on the spot
+* Fixed: Deputy not being promoted to Sheriff when the Sheriff leaves or disconnects
+* Fixed: Button modifiers not having their buttons appear in game
+* Fixed: Investigator cams ability not working on The Fungle or Submerged
+* Fixed: Witch Hex not killing the target player in some circumstances
+* Fixed: Hex ability killer not showing on victim player in end game summary
+* Fixed: Sidekick not showing as Sidekick in task panel
+* Fixed: Sidekick not being promoted to Jackal when the Jackal leaves or disconnects
+* Fixed: Disconnect error causing issues with the lobby
+* Fixed: Votes not showing on players in meetings
+* Fixed: Bounty Hunter target icon not visible with a button modifier
+* Fixed: Bounty Hunter target not updating after bounty is collected
+* Fixed: Amensiac remembering a Bounty Hunter and having no player target icon
+* Fixed: Bomber throw bomb button not displaying
+* Fixed: Bomber not jumping to their kill target when they use their kill ability
+* Fixed: Hunter kill button not showing in Hide and Seek
+* Fixed: Colourblind name text position in Hide and Seek
+* Fixed: When the Doomsayer shoots a lover correctly, their lover should die as well
+* Fixed: Several smaller bugs/errors
+
 ## v0.11.6 BETA
 * Added: Compatibility with Among Us version 2023.10.24
 * Added: Pelican neutral killing role
