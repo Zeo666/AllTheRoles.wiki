@@ -1,4 +1,3 @@
-## FAQ
 ### 1. Does ATR work on mobile and console?
 No it currently does not work on anything other than PC
 ### 2. Which servers can I use when creating a lobby?
