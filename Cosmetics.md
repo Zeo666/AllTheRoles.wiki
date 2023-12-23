@@ -33,3 +33,5 @@ in the command line of either Command Prompt or Powershell and remove any "-" ch
 ## Custom Visors
 Custom visors have been added. Some are currently for testing purposes only.
 
+## Custom Nameplates
+Custom nameplates have been added. Some are currently for testing purposes only.

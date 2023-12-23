@@ -1,13 +1,42 @@
+## v0.11.8 BETA
+* Added: Compatibility with Among Us version 2023.11.28
+* Added: Loading screen
+* Added: All assets and cosmetics are now downloaded/preloaded during the new loading screen 
+* Added: Custom nameplates have been brought back
+* Added: "Update Available" to version text to highlight that the mod can be updated
+* Added: New target icon for Arsonist (so dead players can see who has been doused)
+* Added: New target icon for Plaguebearer (so dead players can see who has been infected)
+* Added: New target icon for Baker (so dead players can see who has been given bread)
+* Added: Neutral faction players now get their own intro sound
+* Added: "Dead Impostors Can't Sabotage" game setting
+* Added: "Can Guess" game setting for the Sheriff
+* Updated: BepInEx to version 6.0.0-be.679
+* Updated: Cosmetic download speed significantly increased
+* Updated: "Mod Update" button only shows when the mod can be updated
+* Updated: Role Generation logic has been reworked for better randomization and reduced chance for players to get the base crewmate role
+* Updated: Any player on the Zipline in The Fungle map can't be transported
+* Updated: Game setting tab buttons have been switched to text for translation support  purposes
+* Updated: Practice mode now gives the player the ability to switch between all the different custom roles
+* Updated: Any Impostor in a Pelicans mouth will no longer be able to activate sabotages
+* Updated: Engineer sealed vents now use a singular sprite on top of the existing vent sprites
+* Fixed: GC crash on start up
+* Fixed: Survivor vest not providing kill protection
+* Fixed: Guardian Angel protect not providing kill protection
+* Fixed: Giant ladder collision issues on The Fungle map
+* Fixed: Mini ladder collision issues on The Fungle map
+* Fixed: Executioner having a possible Swapper target
+* Fixed: Several smaller bugs/errors
+
 ## v0.11.7 BETA
 * Added: "Game Start Cooldown" game setting
 * Added: "Meeting End Cooldown" game setting
 * Added: 4 new colours (Darkness, Royal Green, Ocean & Navy)
 * Added: Pelican & Berserker to "Killing Only" game mode
-* Changed: "Random Spawn" game setting can be set to occur even after meetings
-* Changed: Colours in colour selection is auto sorted from light to dark
-* Changed: On/Off game settings text has been colourised
-* Changed: Giant and Mini modifiers won't be assigned to players when The Fungle map is selected (Temporary)
-* Changed: Several role based min/max game settings modified 
+* Updated: "Random Spawn" game setting can be set to occur even after meetings
+* Updated: Colours in colour selection is auto sorted from light to dark
+* Updated: On/Off game settings text has been colourised
+* Updated: Giant and Mini modifiers won't be assigned to players when The Fungle map is selected (Temporary)
+* Updated: Several role based min/max game settings modified 
 * Fixed: Players getting duplicate tasks
 * Fixed: Crewmates not being able to win by completing all tasks
 * Fixed: Spy not being able to vent or zipline properly and walking on the spot
@@ -36,13 +65,13 @@
 * Added: "Ghost Speed" game setting
 * Added: The Fungle map to random map game settings
 * Added: Lobby welcome message
-* Changed: Updated War description
-* Changed: Draft starts with a fade to black
-* Changed: Astral form ends and transports the player back to their original position
-* Changed: Lobby settings UI text has been polished
-* Changed: Vampire only transforms when the lights are completely out
-* Changed: When the Vigilante is voted out their role will be revealed in the next meeting and they can not be assassinated
-* Changed: Text on task panel now shows number of tasks left
+* Updated: Updated War description
+* Updated: Draft starts with a fade to black
+* Updated: Astral form ends and transports the player back to their original position
+* Updated: Lobby settings UI text has been polished
+* Updated: Vampire only transforms when the lights are completely out
+* Updated: When the Vigilante is voted out their role will be revealed in the next meeting and they can not be assassinated
+* Updated: Text on task panel now shows number of tasks left
 * Fixed: Medic shield effecting the Medic and not their target
 * Fixed: Scorpion red arrow showing for everyone and pointing at a single location
 * Fixed: Banner showing when the credits screen is displayed

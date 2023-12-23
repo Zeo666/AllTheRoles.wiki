@@ -145,18 +145,19 @@ During meetings, the Sheriff can choose to kill someone by guessing their role, 
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Sheriff | The percentage probability of the Sheriff appearing | Percentage | 50% |
-| Misfire Kills Crewmate | Whether the other player is killed if the Sheriff Misfires | Toggle | False |
-| Can Kill Neutral | Whether the Sheriff is able to kill any Neutral bad guy | Toggle | False |
 | Kill Cooldown | The cooldown on the Sheriff's kill button | Time | 25s |
-| Can report who they've killed | Whether the Sheriff is able to report their own kills | Toggle | True |
-| Meeting Kills | The number of kills the Sheriff can do with his ability | Number | 1 |
-| Multiple Kill  | Whether the Sheriff can kill more than once per meeting | Toggle | False |
-| Can Guess Neutral Benign  | Whether the Sheriff can Guess Neutral Benign roles | Toggle | False |
-| Can Guess Neutral Evil  | Whether the Sheriff can Guess Neutral Evil roles | Toggle | False |
-| Can Guess Neutral Killing  | Whether the Sheriff can Guess Neutral Killing roles | Toggle | False |
-| Can Guess Lovers  | Whether the Sheriff can Guess Lovers | Toggle | False |
-| Can Guess After Voting  | Whether the Sheriff can Guess after they have voted | Toggle | False |
+| Misfire Kills Crewmate | Whether the other player is killed if the Sheriff Misfires | Toggle | False |
+| Can Kill Neutral | Whether the Sheriff is able to kill any Neutral bad guy | Toggle | True |
 | No First Round Kill | Whether the Sheriff can't use their kill ability in the first round | Toggle | False |
+| Can report who they've killed | Whether the Sheriff is able to report their own kills | Toggle | False |
+| Can Guess | Whether the sheriff can kill by guessing roles in meetings | Toggle | True |
+| Meeting Kills | The number of kills the Sheriff can do with his ability | Number | 1 |
+| Multiple Kill | Whether the Sheriff can kill more than once per meeting | Toggle | True |
+| Can Guess Neutral Benign | Whether the Sheriff can Guess Neutral Benign roles | Toggle | True |
+| Can Guess Neutral Evil | Whether the Sheriff can Guess Neutral Evil roles | Toggle | True |
+| Can Guess Neutral Killing | Whether the Sheriff can Guess Neutral Killing roles | Toggle | True |
+| Can Guess Lovers | Whether the Sheriff can Guess Lovers | Toggle | False |
+| Can Guess After Voting | Whether the Sheriff can Guess after they have voted | Toggle | True |
 
 -----------------------
 ## Deputy

@@ -81,6 +81,7 @@ Alternatively, you can choose Random, which will hide your role from everyone el
 | Ghost Speed | The speed at which dead players can travel | Factor | 1.5x |
 | Game Start Cooldown | The cooldown for all roles at the start of the game (greater than 0 to enable) | Time | 10s |
 | Meeting End Cooldown | The cooldown for all roles after a meeting (greater than 0 to enable) | Time | 0s |
+| Dead Impostors Can't Sabotage | Whether dead impostors can't use activate sabotages | Toggle | False |
 
 -----------------------
 ## Map Settings
