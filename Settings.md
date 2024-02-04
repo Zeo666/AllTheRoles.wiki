@@ -24,6 +24,7 @@ Alternatively, you can choose Random, which will hide your role from everyone el
 | Vigilante Count | How many Vigilantes will spawn | Number | 1 |
 | Add Arsonist | Whether Arsonist will be added to the role list | Toggle | True |
 | Add Plaguebearer | Whether Plaguebearer will be added to the role list | Toggle | True |
+| Add Reaper | Whether Reaper will be added to the role list | Toggle | True |
 
 -----------------------
 ## Hide And Seek Settings
@@ -82,6 +83,7 @@ Alternatively, you can choose Random, which will hide your role from everyone el
 | Game Start Cooldown | The cooldown for all roles at the start of the game (greater than 0 to enable) | Time | 10s |
 | Meeting End Cooldown | The cooldown for all roles after a meeting (greater than 0 to enable) | Time | 0s |
 | Dead Impostors Can't Sabotage | Whether dead impostors can't use activate sabotages | Toggle | False |
+| Hide Vent Anims in Shadow | Whether players can see vents open or close when outside of vision | Toggle | False |
 
 -----------------------
 ## Map Settings

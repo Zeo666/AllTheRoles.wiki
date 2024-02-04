@@ -1,32 +1,18 @@
 ## Detective
 The Detective is a Crewmate that can examine the chalk outlines of the recently dead.\
-Once examined the Detective can then inspect players to find victims killer. \
-Killers flash red, but the innocent flash green.
+Once examined the Detective can then inspect players to find the victims killer. \
+Killers flash red, but the innocent flash green.\
+In the following meeting, The Detective will receive a report on any dead body or chalk outline they examined.
 
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Detective | The percentage probability of the Detective appearing | Percentage | 50% |
-| Examine Cooldown | The cooldown of the Detective's Examine ability | Time | 10s |
-| Inspect Chalk Outline Casting Duration | The time that you need to stay next to the chalk outline in order to examine it | Time | 1s |
-| Show Detective Reports | Whether the Detective should get information when reporting a body | Toggle | True |
-| Time Where Detective Reports Will Have Role | If a body has been dead for shorter than this amount, the Detective's report will contain the killer's role | Time | 15s |
-| Time Where Detective Reports Will Have Faction | If a body has been dead for shorter than this amount, the Detective's report will contain the killer's faction | Time | 30s |
-
------------------------
-## Haunter
-The Haunter is a dead Crewmate that can reveal Impostors if they finish all their tasks.\
-Upon finishing all of their tasks, Impostors are revealed to alive crewmates after a meeting is called.\
-However, if the Haunter is clicked they lose their ability to reveal Impostors and are once again a normal ghost.
-
-**Game Options**
-| Name | Description | Type | Default |
-|----------|:-------------:|:------:|:------:|
-| Haunter | The percentage probability of the Haunter appearing | Percentage | 50% |
-| When Haunter Can Be Clicked | The amount of tasks remaining when the Haunter Can Be Clicked | Number | 5 |
-| Haunter Alert | The amount of tasks remaining when the Impostors are alreted that the Haunter is nearly finished | Number | 1 |
-| Haunter Reveals Neutral Roles | Whether the Haunter also Reveals Neutral Roles | Toggle | False |
-| Who Can Click Haunter | Whether even other Crewmates can click the Haunter | All / Non-Crew / Imps Only | All |
+| Examine/Inspect Cooldown | The cooldown of the Detective's Examine/Inspect ability | Time | 10s |
+| Examine Chalk Outline Casting Duration | The time that you need to stay next to the chalk outline in order to examine it | Time | 1s |
+| Show Reports | Whether the Detective should get information when reporting a body | Toggle | True |
+| Time Reports Will Have Role | If a body has been dead for shorter than this amount, the Detective's report will contain the killer's role | Time | 15s |
+| Time Reports Will Have Faction | If a body has been dead for shorter than this amount, the Detective's report will contain the killer's faction | Time | 30s |
 
 -----------------------
 ## Investigator
@@ -99,19 +85,18 @@ However, when they only have a single task left, the Impostors get an arrow poin
 
 -----------------------
 ## Spy
-The Spy is a Crewmate that gains more information when on Admin Table and can open the admin table from anywhere on the map.\
-On Admin Table, the Spy can see the colors of every person on the map.\
-The Spy can also vent, and has a lighter ability that temporarily increases their vision.
+The Spy is a Crewmate that can reveal information from players by planting bugs on them.\
+Information such as interacts, revives, sucessful and failed attacks, retaliations and status effects.\
+The Spy can also gain more information when on the Admin Table and can open the Admin Table from anywhere on the map.\
+On the Admin Table, the Spy can see the colors of every person on the map.\
+The Spy can also vent.
 
 **Game Options**
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Spy | The percentage probability of the Spy appearing | Percentage | 50% |
+| Plant Bug Cooldown | The vooldown of the Spy's Bug ability | Time | 30s |
 | Spy Vent | Spy Can Vent | Toggle | True |
-| Admin Table Charges | The number of times the Spy can view the admin table | Number | 5 |
-| Admin Table Duration | The duration of one admin table charge | Time | 10s |
-| Lighter Cooldown | The vooldown of the Spy's lighter ability | Time | 30s |
-| Lighter Duration | The duration of the Spy's lighter ability | Time | 15s |
 
 -----------------------
 ## Trapper
@@ -249,9 +234,9 @@ A report can contain the name of the killer or the color type (Darker/Lighter)
 | ShowShieldActivated | Shield Will Be Activated | Instantly / Instantly, Visible After Meeting / After Meeting | Instantly |
 | Shield breaks on murder attempt | Whether the Shield breaks when someone attempts to Kill them | Toggle | False |
 | Shield Resets After Meeting | Shield Resets After Meeting | Toggle | False |
-| Show Medic Reports | Whether the Medic should get information when reporting a body | Toggle | True |
-| Time Where Medic Will Have Name | If a body has been dead for shorter than this amount, the Medic's report will contain the killer's name | Time | 0s |
-| Time Where Medic Will Have Color Type | If a body has been dead for shorter than this amount, the Medic's report will have the type of color | Time | 15s |
+| Show Reports | Whether the Medic should get information when reporting a body | Toggle | True |
+| Time Reports Will Have Name | If a body has been dead for shorter than this amount, the Medic's report will contain the killer's name | Time | 0s |
+| Time Reports Will Have Color Type | If a body has been dead for shorter than this amount, the Medic's report will have the type of color | Time | 15s |
 | Max Vitals Charges | Number of charges you can view the vitals panel | Number | 5 |
 | Vitals Duration | How long a single charge lasts for | Time | 10s |
 
@@ -291,7 +276,8 @@ The Medium is a Crewmate that can see ghosts.\
 During each round the Medium has an ability called Mediate.\
 If the Medium uses this ability and no one is dead, nothing will happen.\
 However, if someone is dead, the Medium and the dead player will be able to see each other and communicate from beyond the grave!\
-After a meeting the Medium can view the souls of the dead and can ask them for more information.
+After a meeting the Medium can view the souls of the dead and can ask them for more information.\
+In the following meeting, the Medium will receive a report on any soul they questioned.
 
 **Game Options**
 | Name | Description | Type | Default |
@@ -381,3 +367,18 @@ Players taunted only reset if the Tank uses their Taunt ability again.\
 | Taunt Cooldown | The cooldown of the Tank's Taunt ability | Time | 25s |
 | Taunt Radius | The area of effect size when taunting | Factor | 1x |
 | Max Taunt Count | The number of players that can be taunted at any one time | Number | 1 |
+
+-----------------------
+## Haunter
+The Haunter is a dead Crewmate that can reveal Impostors if they finish all their tasks.\
+Upon finishing all of their tasks, Impostors are revealed to alive crewmates after a meeting is called.\
+However, if the Haunter is clicked they lose their ability to reveal Impostors and are once again a normal ghost.
+
+**Game Options**
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Haunter | The percentage probability of the Haunter appearing | Percentage | 50% |
+| When Haunter Can Be Clicked | The amount of tasks remaining when the Haunter Can Be Clicked | Number | 5 |
+| Haunter Alert | The amount of tasks remaining when the Impostors are alreted that the Haunter is nearly finished | Number | 1 |
+| Haunter Reveals Neutral Roles | Whether the Haunter also Reveals Neutral Roles | Toggle | False |
+| Who Can Click Haunter | Whether even other Crewmates can click the Haunter | All / Non-Crew / Imps Only | All |

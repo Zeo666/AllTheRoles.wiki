@@ -1,3 +1,31 @@
+﻿## v0.11.9 BETA
+* Added: Reaper neutral killer role
+* Added: Death neutral apocalypse role (Evolved form of Reaper)
+* Added: "Hide Vent Anims in Shadows" game setting
+* Added: Host information in meetings
+* Added: Pelican devour button graphics
+* Added: Death notifications for dead players
+* Updated: Spy "Flashlight" ability replaced with "Bug" ability which gathers data for the Spy
+* Updated: Pestilence now has an alert message like the other neutral apocolypse roles
+* Updated: Pestilence role reworked: All players start with 1 stack of pestilence, at 3 stacks they will die
+           Players receive more stacks when they are interacted with or they interact with the Pestilence
+* Updated: Shifter now has to select living crewmates in meetings to shift with
+* Updated: Witch hexed targets now have an '※' icon next to their names for the Witch
+* Updated: Warlock cursed targets now have an '※' icon next to their names for the Warlock
+* Updated: Necromancer Raise button graphics
+* Updated: Doomsayer Observe button graphics
+* Updated: Mayor vote dump button graphics
+* Fixed: Mayor votes should now be correct
+* Fixed: Famine and War no longer die if their lover dies
+* Fixed: Bodyguard can no longer kill on guard invincible killers
+* Fixed: Ghost roles should now spawn correctly
+* Fixed: Transporter can now die from transporting a berserking Berserker
+* Fixed: Medic shield should now be removed from target if the Medic dies
+* Fixed: Morphling shapeshift issues when the Mushroom Sabotage is active in The Fungle
+* Fixed: Several role affecting hand colour issues on the zip line in The Fungle 
+* Fixed: Visor selection highlight not showing in Visor Tab
+* Fixed: Several smaller bugs/errors
+
 ## v0.11.8 BETA
 * Added: Compatibility with Among Us version 2023.11.28
 * Added: Loading screen
