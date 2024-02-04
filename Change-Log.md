@@ -7,7 +7,7 @@
 * Added: Death notifications for dead players
 * Updated: Spy "Flashlight" ability replaced with "Bug" ability which gathers data for the Spy
 * Updated: Pestilence now has an alert message like the other neutral apocolypse roles
-* Updated: Pestilence role reworked: All players start with 1 stack of pestilence, at 3 stacks they will die
+* Updated: Pestilence role reworked: All players start with 1 stack of pestilence, at 3 stacks they will die\
            Players receive more stacks when they are interacted with or they interact with the Pestilence
 * Updated: Shifter now has to select living crewmates in meetings to shift with
 * Updated: Witch hexed targets now have an '※' icon next to their names for the Witch
