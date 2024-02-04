@@ -15,6 +15,7 @@
 [ExtraRolesAmongUs](https://github.com/NotHunter101/ExtraRolesAmongUs) - For the Engineer & Medic roles from <b>NotHunter101</b>.\
 [TooManyRolesMods](https://github.com/Hardel-DW/TooManyRolesMods) - For the Investigator & Time Lord roles from <b>Hardel-DW</b>.\
 [Goose-Goose-Duck](https://store.steampowered.com/app/1568590/Goose_Goose_Duck) - Idea for the Vulture, Pelican roles and Professional modifier from <b>Slushiegoose</b>.\
+[Town of Salem 2](https://store.steampowered.com/app/2140510/Town_of_Salem_2) - Idea for Baker/Famine, Beserker/War & Reaper/Death roles from BlankMediaGames LLC
 [TownOfUs](https://github.com/slushiegoose/Town-Of-Us) - Idea for Shifter, Executioner, Arsonist, Glitch, Phantom, Swooper, Miner, Janitor, Underdog, Undertaker, Mayor, Swapper, Altruist roles from <b>Slushiegoose</b>.\
 [TownOfUs-R](https://github.com/eDonnes124/Town-Of-Us-R) - Idea for Detective, Spy, Mystic, Guardian Angel, Juggernaut, Blackmailer, Traitor, Werewolf, Plaguebearer, Survivor, Amnesiac, Poisoner, Trapper, Imitator, Haunter roles from <b>eDonnes124</b> & the TownOfUs-R Team.\
 [TheOtherRoles](https://github.com/Eisbison/TheOtherRoles) - Idea for Deputy, Bounty Hunter, Ninja, Lawyer, Witch, Warlock roles from <b>Eisbison</b> & the Other Roles Team.\
