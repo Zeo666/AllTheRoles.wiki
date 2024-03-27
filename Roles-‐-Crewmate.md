@@ -369,6 +369,23 @@ Players taunted only reset if the Tank uses their Taunt ability again.\
 | Max Taunt Count | The number of players that can be taunted at any one time | Number | 1 |
 
 -----------------------
+## Oracle
+The Oracle is a Crewmate that can get another player to provide insight information to them.\
+The Oracle has 3 abilities, the first is that when they die, the person who gave insight to them will reveal their alignment.\
+The second, is that every meeting the Oracle receives insight about who might be evil.\
+The final ability is giving a blessing to the person who gave them insight and gain vote immunity!
+
+**Game Options**
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Oracle | The percentage probability of the Oracle appearing | Percentage | 50% |
+| Insight Cooldown | The Cooldown of the Oracle's Insight ability | Time | 25s |
+| Reveal Accuracy | The percentage probability of the Oracle's target player telling the truth | Percentage | 80% |
+| Neutral Benign show up as Evil | Neutral Benign roles show up as Evil | Toggle | False |
+| Neutral Evil show up as Evil | Neutral Evil roles show up as Evil | Toggle | False |
+| Neutral Killing show up as Evil | Neutral Killing roles show up as Evil | Toggle | True |
+
+-----------------------
 ## Haunter
 The Haunter is a dead Crewmate that can reveal Impostors if they finish all their tasks.\
 Upon finishing all of their tasks, Impostors are revealed to alive crewmates after a meeting is called.\

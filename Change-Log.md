@@ -1,4 +1,16 @@
-﻿## v0.11.9 BETA
+﻿## v0.11.10 BETA
+* Added: Compatibility with Among Us version 2024.3.5
+* Added: Oracle crewmate investigative role
+* Added: Trapper trap vent button graphics
+* Added: Scorpion teleport button graphics
+* Updated: Reordered the colour palette to improve the integration with Better Crew Link
+* Fixed: Blackmail button being on top of the kill button
+* Fixed: Imitated role buttons not having the right cooldown after meetings
+* Fixed: Snitch showing imp arrows straight away when lover is a killer
+* Fixed: Reaper collect button text not displaying correctly
+* Fixed: Several smaller bugs/errors
+
+## v0.11.9 BETA
 * Added: Reaper neutral killer role
 * Added: Death neutral apocalypse role (Evolved form of Reaper)
 * Added: "Hide Vent Anims in Shadows" game setting
