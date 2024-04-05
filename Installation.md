@@ -6,7 +6,7 @@
 - Among Us
 - Steam or Epic Games\
 
-THIS MOD DOES NOT SUPPORT MOBILE/TABLET OR CONSOLES!
+**THIS MOD DOES NOT SUPPORT MOBILE/TABLET OR CONSOLES!**
 
 ## Windows Installation Steam
 1. [Download](https://github.com/Zeo666/AllTheRoles/releases/latest) the latest version of All The Roles.
