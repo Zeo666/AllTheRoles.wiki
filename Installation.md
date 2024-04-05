@@ -3,7 +3,7 @@
 - Steam or Epic Games
 
 ## Windows Installation Steam
-1. [Download](#releases) the latest version of All The Roles version.
+1. [Download](#releases) the latest version of All The Roles.
 2. Go to your Steam Library and then go to the Among Us page.
 3. Right-click Among Us > click `Manage` > click `Browse local files`.
 4. In the File Explorer, delete the entire `Among Us` folder.
@@ -44,3 +44,8 @@ Not working? You might want to install the dependency [vc_redist](https://aka.ms
 3. Extract it to `~/.steam/steam/steamapps/common/Among Us`
 4. Enable `winhttp.dll` via the proton winecfg (https://docs.bepinex.dev/articles/advanced/steam_interop.html#open-winecfg-for-the-target-game)
 5. Launch the game via Steam
+
+## Manual Cosmetic Installation
+1. [Download](#releases) the latest version of All The Roles Cosmetics.
+2. Extract the `AllTheRolesCosmetics.zip` file into your `Among Us - ATR` folder
+3. You should now have 3 new folders `CustomHats`, `CustomVisors` & `CustomNameplates` in the same folder as your `Among Us.exe` file
