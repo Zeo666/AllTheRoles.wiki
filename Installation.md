@@ -1,9 +1,13 @@
+## Files
+Latest Releases: https://github.com/Zeo666/AllTheRoles/releases/latest
+Alternative: https://www.curseforge.com/among-us/all-mods/all-the-roles
+
 ## Requirements 
 - Among Us
 - Steam or Epic Games
 
 ## Windows Installation Steam
-1. [Download](#releases) the latest version of All The Roles.
+1. [Download](https://github.com/Zeo666/AllTheRoles/releases/latest) the latest version of All The Roles.
 2. Go to your Steam Library and then go to the Among Us page.
 3. Right-click Among Us > click `Manage` > click `Browse local files`.
 4. In the File Explorer, delete the entire `Among Us` folder.
@@ -21,7 +25,7 @@ A first launch may take up to 5 minutes, so be patient if it doesn't launch imme
 Not working? You might want to install the dependency [vc_redist](https://aka.ms/vs/16/release/vc_redist.x86.exe)
 
 ## Windows Installation Epic
-1. [Download](#releases) the All The Roles version corresponding to the installed Among Us version.
+1. [Download](https://github.com/Zeo666/AllTheRoles/releases/latest) the All The Roles version corresponding to the installed Among Us version.
 2. Go to your Epic Games library.
 3. Find Among Us and click on the 3 dots `...` > click `Uninstall`.
 4. Confirm you want to Uninstall Among Us.
@@ -49,3 +53,5 @@ Not working? You might want to install the dependency [vc_redist](https://aka.ms
 1. [Download](#releases) the latest version of All The Roles Cosmetics.
 2. Extract the `AllTheRolesCosmetics.zip` file into your `Among Us - ATR` folder
 3. You should now have 3 new folders `CustomHats`, `CustomVisors` & `CustomNameplates` in the same folder as your `Among Us.exe` file
+
+### THIS MOD DOES NOT SUPPORT MOBILE/TABLET OR CONSOLES!
