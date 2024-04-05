@@ -4,7 +4,9 @@
 
 ## Requirements 
 - Among Us
-- Steam or Epic Games
+- Steam or Epic Games\
+
+THIS MOD DOES NOT SUPPORT MOBILE/TABLET OR CONSOLES!
 
 ## Windows Installation Steam
 1. [Download](https://github.com/Zeo666/AllTheRoles/releases/latest) the latest version of All The Roles.
@@ -53,5 +55,3 @@ Not working? You might want to install the dependency [vc_redist](https://aka.ms
 1. [Download](https://github.com/Zeo666/AllTheRoles/releases/latest) the latest version of All The Roles Cosmetics.
 2. Extract the `AllTheRolesCosmetics.zip` file into your `Among Us - ATR` folder
 3. You should now have 3 new folders `CustomHats`, `CustomVisors` & `CustomNameplates` in the same folder as your `Among Us.exe` file
-
-### THIS MOD DOES NOT SUPPORT MOBILE/TABLET OR CONSOLES!
