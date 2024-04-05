@@ -1,6 +1,6 @@
 ## Files
-Latest Releases: https://github.com/Zeo666/AllTheRoles/releases/latest
-Alternative: https://www.curseforge.com/among-us/all-mods/all-the-roles
+- Latest Releases: https://github.com/Zeo666/AllTheRoles/releases/latest
+- Alternative: https://www.curseforge.com/among-us/all-mods/all-the-roles
 
 ## Requirements 
 - Among Us
