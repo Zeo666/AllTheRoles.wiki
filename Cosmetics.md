@@ -7,6 +7,10 @@ Multiple new colors have been added for crewmates to pick from.\
 We have a range of brand new hats developed by HannahTheBeef.\
 And Himicane has provided us with a number of hats currently seen in Town of Us Reactivated.\
 \
+A hat consists of up to four textures. The aspect ratio of the textures has to be 4:5, we recommend 300px x 375px.\
+These textures include the Main texture, Flipped texture, Climb texture and Back texture.\
+The Main texture can also utilise the following 3 parameters: bounce, behind and adaptive.\
+\
 If you want to make some hats for ATR a template has been provided:\
 Hat Template available [here](https://github.com/Zeo666/AllTheRoles/raw/main/ATRHatTemplates.zip)\
 \
@@ -32,6 +36,37 @@ in the command line of either Command Prompt or Powershell and remove any "-" ch
 
 ## Custom Visors
 Custom visors have been added. Some are currently for testing purposes only.
+\
+A visor consists of one texture. The aspect ratio of the textures has to be 4:5, we recommend 300px x 375px.
+The Main texture can utilise the following parameter: adaptive.\
+\
+If you want to make some visors for ATR you can use the hat template provided.
+\
+Below is an example of JSON text you will need to provide alongside the image files:
+```
+{
+    "author": "HannahTheBeef",
+    "adaptive": false,
+    "name": "Princess Bride",
+    "package": "HannahTheBeef Visors",
+    "reshasha": "7896c30788deb693cf2170e984e88346",
+    "resource": "PrincessBride.png"
+},
+```
 
 ## Custom Nameplates
 Custom nameplates have been added. Some are currently for testing purposes only.
+\
+If you want to make some nameplates for ATR a template has been provided:\
+Nameplate Template available [here](https://github.com/Zeo666/AllTheRoles/raw/main/ATRHatTemplates.zip)\
+\
+Below is an example of JSON text you will need to provide alongside the image files:
+```
+{
+    "author": "Zeo",
+    "name": "Blue Nameplate",
+    "package": "Community Nameplates",
+    "reshasha": "07c15ae2adafa75da17ef19aa28b79c2",
+    "resource": "BlueNameplate.png"
+},
+```
