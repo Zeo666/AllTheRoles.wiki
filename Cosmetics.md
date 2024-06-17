@@ -35,14 +35,14 @@ certutil -hashfile HighlandCow_adaptive_bounce.png MD5
 in the command line of either Command Prompt or Powershell and remove any "-" characters.
 
 ## Custom Visors
-Custom visors have been added. Some are currently for testing purposes only.
+Custom visors have been added. Some are currently for testing purposes only.\
 \
-A visor consists of one texture. The aspect ratio of the textures has to be 4:5, we recommend 300px x 375px.
+A visor consists of one texture. The aspect ratio of the textures has to be 4:5, we recommend 300px x 375px.\
 The Main texture can utilise the following parameter: adaptive.\
 \
 If you want to make some visors for ATR you can use the hat template provided.
 \
-Below is an example of JSON text you will need to provide alongside the image files:
+Below is an example of JSON text you will need to provide alongside the image file:
 ```
 {
     "author": "HannahTheBeef",
@@ -55,12 +55,12 @@ Below is an example of JSON text you will need to provide alongside the image fi
 ```
 
 ## Custom Nameplates
-Custom nameplates have been added. Some are currently for testing purposes only.
+Custom nameplates have been added. Some are currently for testing purposes only.\
 \
 If you want to make some nameplates for ATR a template has been provided:\
 Nameplate Template available [here](https://github.com/Zeo666/AllTheRoles/raw/main/ATRHatTemplates.zip)\
 \
-Below is an example of JSON text you will need to provide alongside the image files:
+Below is an example of JSON text you will need to provide alongside the image file:
 ```
 {
     "author": "Zeo",
