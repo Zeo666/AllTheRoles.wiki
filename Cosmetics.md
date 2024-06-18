@@ -40,7 +40,7 @@ Custom visors have been added. Some are currently for testing purposes only.\
 A visor consists of one texture. The aspect ratio of the textures has to be 4:5, we recommend 300px x 375px.\
 The Main texture can utilise the following parameter: adaptive.\
 \
-If you want to make some visors for ATR you can use the hat template provided.
+If you want to make some visors for ATR you can use the hat template provided.\
 \
 Below is an example of JSON text you will need to provide alongside the image file:
 ```
