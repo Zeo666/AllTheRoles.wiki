@@ -1,4 +1,21 @@
-﻿## v0.11.10 BETA
+﻿## v0.11.11 BETA
+* Added: Compatibility with Among Us version 2024.6.18
+* Added: EMP global modifier
+* Added: Min/Max modifier settings
+* Added: "Vanilla" game mode option
+* Added: "No Random Options" game setting for Draft mode
+* Added: "Show Morph Animation" game setting for the Morphling
+* Added: New mod loader/updater with Submerged and LevelImposter compatibility 
+* Updated: All new lobby settings UI
+* Updated: Vanilla games can be selected via the game mode setting
+* Updated: Janitor and Vulture abilities will now prevent creation of crime scenes and spirits
+* Updated: Detective & Medium abilities have their own button instead of one dynamic button
+* Updated: "Probability Of A Completely Vanilla Game" game option remove
+* Fixed: Revived players no longer leave crime scenes or spirits
+* Fixed: Oracle missing from assassin selection menu
+* Fixed: Several smaller bugs/errors
+
+## v0.11.10 BETA
 * Added: Compatibility with Among Us version 2024.3.5
 * Added: Oracle crewmate investigative role
 * Added: Trapper trap vent button graphics

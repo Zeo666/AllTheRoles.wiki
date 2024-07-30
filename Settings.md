@@ -1,8 +1,7 @@
 ## Game Mode Settings
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Game Mode | What game mode the next game will be | Classic / Draft / All Any / Killing Only / Hide And Seek | Classic |
-| Vanilla Game | Probability Of A Completely Vanilla Game | Percentage | 0% |
+| Game Mode | What game mode the next game will be | Classic / Draft / All Any / Killing Only / Hide And Seek / Vanilla | Classic |
 | Enable Modifiers | Whether modifiers are assigned to players | Toggle | False |
 
 -----------------------
@@ -14,6 +13,7 @@ Alternatively, you can choose Random, which will hide your role from everyone el
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
 | Hide role selections | Hide all role selections for each player | Toggle | False |
+| No Random Option | No random role option is available to select | Toggle | False |
 
 -----------------------
 ## Killing Only Settings
@@ -95,7 +95,8 @@ Alternatively, you can choose Random, which will hide your role from everyone el
 | Random Map Polus | Polus Chance | Percentage | 0% |
 | Random Map Airship | Airship Chance | Percentage | 0% |
 | Random Map Fungle | Fungle Chance | Percentage | 0% |
-<!--| Random Map Submerged | Submerged Chance | Percentage | 0% |-->
+| Random Map Submerged | Submerged Chance | Percentage | 0% |
+| Random Map LevelImposter | LevelImposter Chance | Percentage | 0% |
 
 -----------------------
 ## Better Polus Settings

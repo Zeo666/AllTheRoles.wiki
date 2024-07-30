@@ -255,6 +255,17 @@ The Chameleon becomes (partially or fully) invisible when standing still for x-s
 | Minimum Visibility | Minimum Visibility | Factor | 0% |
 
 -----------------------
+## EMP
+**Applied to: All**\
+EMP has the ability to reset the cooldowns of every ability of every player.
+
+**Game Options**
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| EMP | The percentage probability of the EMP appearing | Percentage | 50% |
+| Max Charges | The number of times the EMP can be used | Number | 3 |
+
+-----------------------
 ## Professional
 **Applied to: Killers**\
 Professional is a killer only modifier that makes any dead body instantly disappear.\
