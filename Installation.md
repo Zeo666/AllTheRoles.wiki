@@ -18,8 +18,8 @@
 7. Click on `VERIFY INTEGRITY OF GAME FILES...`.
 8. Wait for Steam to download a clean version of Among Us.
 9. Duplicate the new Among Us Folder.
-10. Rename it to `Among Us - ATR`.
-11. Copy or move the contents of the All The Roles zip file into the new `Among Us - ATR` folder you have just created.
+10. Rename it to `All The Roles`.
+11. Copy or move the contents of the All The Roles zip file into the new `All The Roles` folder you have just created.
 13. Finally, launch `Among Us.exe` from that folder.
 
 A first launch may take up to 5 minutes, so be patient if it doesn't launch immediately.
@@ -37,8 +37,11 @@ Not working? You might want to install the dependency [vc_redist](https://aka.ms
 8. Click on Install.
 9. Click Yes on the Windows popup.
 10. Paste the folder path into the Windows search bar and hit enter.
-12. Copy or move the contents of the All The Roles zip file into the AmongUs folder.
-13. Finally, launch Among Us from Epic Games library.
+11. Copy all of the Among Us files and paste them inside a new folder called `All The Roles` somewhere on your desktop.
+12. Copy or move the contents of the All The Roles zip file into the new `All The Roles` folder you have just created.
+13. Add the folder as a exclusion for any antivirus you have and [windows defender](https://www.elevenforum.com/t/add-or-remove-exclusions-for-microsoft-defender-antivirus-in-windows-11.8797/#One).
+14. Download the [exe file here](https://github.com/whichtwix/EpicGamesStarter/releases/latest) and place it in the folder.
+15. Finally, launch `EpicGamesStarter.exe` from that folder.
 
 A first launch may take up to 5 minutes, so be patient if it doesn't launch immediately.
 
