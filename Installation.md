@@ -4,7 +4,7 @@
 
 ## Requirements 
 - Among Us
-- Steam or Epic Games\
+- Steam or Epic Games
 
 **THIS MOD DOES NOT SUPPORT MOBILE/TABLET OR CONSOLES!**
 
