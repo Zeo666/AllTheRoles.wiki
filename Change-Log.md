@@ -1,4 +1,21 @@
-﻿## v0.11.11 BETA
+﻿## v0.11.12 BETA
+* Added: Compatibility with Among Us version 2024.8.13
+* Updated: Ninja abilities now share a cooldown
+* Fixed: Hats and Visors not loading in the player customisation menu
+* Fixed: Certain death reasons not display correctly in the game summary
+* Fixed: Crew task win causing end game summary screen to not render
+* Fixed: Having the player customisation menu causing draft buttons to not render if open on draft start
+* Fixed: Scorpion teleport not working on other clients
+* Fixed: Warlock abilities not sharing a cooldown if "Trigger Both Cooldowns" is set to true
+* Fixed: Deputy not gaining Kill ability on promotion
+* Fixed: Reaper soul collector ability working on previously collected bodies
+* Fixed: Survivor vest ability now uses the correct button text and art
+* Fixed: Astral rejoining their body after a kill and causing them to end up outside of the map in certain areas
+* Fixed: Chat messages not showing properly for players with a custom colour
+* Fixed: Players being stuck after a minigame closes
+* Fixed: Several smaller bugs/errors
+
+* ## v0.11.11 BETA
 * Added: Compatibility with Among Us version 2024.6.18
 * Added: EMP global modifier
 * Added: Min/Max modifier settings
