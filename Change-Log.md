@@ -29,7 +29,7 @@
 * Fixed: Witch crash issue
 * Fixed: Several smaller bugs/errors
 
-* ## v0.11.12 BETA
+## v0.11.12 BETA
 * Added: Compatibility with Among Us version 2024.8.13
 * Updated: Ninja abilities now share a cooldown
 * Fixed: Hats and Visors not loading in the player customisation menu
@@ -46,7 +46,7 @@
 * Fixed: Players being stuck after a minigame closes
 * Fixed: Several smaller bugs/errors
 
-* ## v0.11.11 BETA
+## v0.11.11 BETA
 * Added: Compatibility with Among Us version 2024.6.18
 * Added: EMP global modifier
 * Added: Min/Max modifier settings
