@@ -1,4 +1,35 @@
-﻿## v0.11.12 BETA
+﻿## v0.11.13 BETA
+* Added: Compatibility with Among Us version 2024.9.4
+* Added: More effects that can be tracked by the Spy
+* Added: Target icon for blackmail targets
+* Added: Ninja Assassinate button graphics
+* Added: Detective Examine button graphics
+* Added: Medium Spirit button graphics
+* Added: Poltergeist Prank button graphics
+* Added: Berserker Berserk button graphics
+* Added: EMP button graphics
+* Added: Hunter Tracking button graphics
+* Added: Game start countdown sound to Draft screen
+* Updated: Min value for Engineer seal vent charges can be set to 0
+* Updated: Several role descriptions
+* Updated: Refactored player tracking icons
+* Updated: Spy target icon
+* Updated: Witch target icon
+* Updated: Warlock target icon
+* Updated: Made it easier to see darker coloured roles & modifiers in the game settings
+* Updated: Moved game name & version text
+* Fixed: Player tracker icons not rendering skins properly
+* Fixed: Medic shield not being broken on Medic death
+* Fixed: Chat messages appearing below Draft screen text
+* Fixed: Spy messages not loading correctly in meeting chat
+* Fixed: Hunter Tracking arrows not turning off
+* Fixed: Plaguebearer infection spread occurring faster than expected
+* Fixed: Disconnect errors
+* Fixed: Hat Cosmetics errors
+* Fixed: Witch crash issue
+* Fixed: Several smaller bugs/errors
+
+* ## v0.11.12 BETA
 * Added: Compatibility with Among Us version 2024.8.13
 * Updated: Ninja abilities now share a cooldown
 * Fixed: Hats and Visors not loading in the player customisation menu
