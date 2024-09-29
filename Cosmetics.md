@@ -42,7 +42,7 @@ certutil -hashfile Espeon_adaptive_bounce.png MD5
 ```
 in the command line of either Command Prompt or Powershell and remove any "-" characters.
 
-> [!TIP]
+> [!NOTE]
 > If you want to make some hats for ATR a template has been provided:\
 > Hat Template available [here](https://github.com/Zeo666/AllTheRoles/raw/main/ATRHatTemplates.zip)
 
@@ -69,7 +69,7 @@ Below is an example of JSON text you will need to provide alongside the image fi
 }
 ```
 
-> [!TIP]
+> [!NOTE]
 > If you want to make some visors for ATR a template has been provided:\
 > Hat Template available [here](https://github.com/Zeo666/AllTheRoles/raw/main/ATRHatTemplates.zip)
 
@@ -89,6 +89,6 @@ Below is an example of JSON text you will need to provide alongside the image fi
 }
 ```
 
-> [!TIP]
+> [!NOTE]
 > If you want to make some nameplates for ATR a template has been provided:\
 > Nameplate Template available [here](https://github.com/Zeo666/AllTheRoles/raw/main/ATRHatTemplates.zip)
