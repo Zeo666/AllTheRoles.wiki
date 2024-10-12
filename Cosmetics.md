@@ -88,7 +88,7 @@ Below is an example of JSON text you will need to provide alongside the image fi
 }
 ```
 
-To generate the JSON for your nanmeplate you can now use a custom tool built just for this purpose [here](https://zeo666.github.io/nameplate.html)
+To generate the JSON for your nameplate you can now use a custom tool built just for this purpose [here](https://zeo666.github.io/nameplate.html)
 
 > [!NOTE]
 > If you want to make some nameplates for ATR a template has been provided:\
