@@ -20,7 +20,7 @@
 9. Duplicate the new Among Us Folder.
 10. Rename it to `All The Roles`.
 11. Copy or move the contents of the All The Roles zip file into the new `All The Roles` folder you have just created.
-13. Finally, launch `Among Us.exe` from that folder.
+12. Finally, launch `Among Us.exe` from that folder.
 
 A first launch may take up to 5 minutes, so be patient if it doesn't launch immediately.
 
