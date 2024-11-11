@@ -92,4 +92,4 @@ To generate the JSON for your nameplate you can now use a custom tool built just
 
 > [!NOTE]
 > If you want to make some nameplates for ATR a template has been provided:\
-> Nameplate Template available [here](https://github.com/Zeo666/AllTheRoles/raw/main/ATRHatTemplates.zip)
+> Nameplate Template available [here](https://github.com/Zeo666/AllTheRoles/raw/main/ATRNameplateTemplate.zip)
