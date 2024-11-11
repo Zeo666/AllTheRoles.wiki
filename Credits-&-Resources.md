@@ -8,6 +8,7 @@
 [BepInEx](https://github.com/BepInEx) - For hooking game functions.\
 [BryBry16](https://github.com/Brybry16/BetterPolus) - For the code used for Better Polus.\
 [Submerged](https://github.com/SubmergedAmongUs/Submerged) - For the submerged map by 5up and the submerged team.
+[LevelImposter](https://github.com/DigiWorm0/LevelImposter) - For the LevelImposter mod by DigiWorm and the LevelImposter team.
 
 ## Role & Modifier Ideas
 [Among-Us-Sheriff-Mod](https://github.com/Woodi-dev/Among-Us-Sheriff-Mod) - For the Sheriff role from <b>Woodi-dev</b>.\
