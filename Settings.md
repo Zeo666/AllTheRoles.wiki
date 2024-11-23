@@ -84,6 +84,8 @@ Alternatively, you can choose Random, which will hide your role from everyone el
 | Meeting End Cooldown | The cooldown for all roles after a meeting (greater than 0 to enable) | Time | 0s |
 | Dead Impostors Can't Sabotage | Whether dead impostors can't use activate sabotages | Toggle | False |
 | Hide Vent Anims in Shadow | Whether players can see vents open or close when outside of vision | Toggle | False |
+| Crew Killers Continue | Whether the game will continue if a crew killer is still alive | Toggle | False |
+| Last 2 No Venting | Whether the final 2 players can vent | Toggle | False |
 
 -----------------------
 ## Map Settings

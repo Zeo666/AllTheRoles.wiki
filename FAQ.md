@@ -7,8 +7,8 @@ Everyone. ATR is not a host only mod. Anyone without the mod won't be able to jo
 ### 4. Does Better Crew Link work with ATR?
 Yes. But BCL is not 100% compatible with ATR (Like colours, custom hats etc), we have asked.
 ### 5. Which version of Among Us is ATR compatible with?
-Version 2024.9.4
+Version 2024.11.26
 ### 6. How do I fix the black screen issue after the mod loads?
 Delete your Appdata/locallow/innersloth/Among Us folder 
 ### 7. Can I run the mod on a version of Among Us obtained from the Xbox Store or the Microsoft Store?
-Possibly, but there is no support for that at present
+Yes, but there is no support for that at present. You will need to download the "MS" version of the mod

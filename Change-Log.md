@@ -1,4 +1,18 @@
-﻿## v0.11.13 BETA
+﻿## v0.12.0 BETA
+* Added: Compatibility with Among Us version 2024.10.29 & 2024.11.26
+* Added: "Crew Killers Continue" game setting
+* Added: "Last 2 No Venting" game setting
+* Added: "Lovers Can Kill Each Other" game setting
+* Updated: Custom Hats can now be tested in CustomHats/Test folder
+* Fixed: "Voted out" message not showing in game summary
+* Fixed: Phantom, Tracker & Noisemaker roles being selected on game start
+* Fixed: Ghost roles not triggering in game
+* Fixed: Custom Hats not rendering
+* Fixed: Game continuing after all bad guys are dead
+* Fixed: Decoys rendering issues
+* Fixed: Several smaller bugs/errors
+
+* ## v0.11.13 BETA
 * Added: Compatibility with Among Us version 2024.9.4
 * Added: More effects that can be tracked by the Spy
 * Added: Target icon for blackmail targets
