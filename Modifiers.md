@@ -132,6 +132,7 @@ If Avenger Activate Time is set to "After Meeting" the Avenger will spawn in a r
 | Both Lovers Die | Whether the other Lover automatically dies if the other does | Toggle | True |
 | Loving Impostor Probability | The chances of one lover being an Impostor | Percentage | 20% |
 | Neutral Roles Can Be Lovers | Whether a Lover can be a Neutral Role | Toggle | True |
+| Lovers Can Kill Each Other | Whether lovers can kill each other if they have a kill ability | Toggle | False |
 | Lovers Can Be Avenged | Lovers Can Be Avenged | Toggle | True |
 | Avenger Activate Time | Avenger Activate Time | Immediately / After Meeting | Immediately |
 | Avenger Kill Cooldown | Avenger Kill Cooldown | Time | 25s |
