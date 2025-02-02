@@ -1,4 +1,15 @@
-﻿## v0.12.0 BETA
+﻿## v0.12.1 BETA
+* Added: New neutral intro message
+* Fixed: Numbered game option settings from having a hard min value of 1 and max of 3
+* Fixed: Altruist revive cooldown and revive cast duration settings being flipped
+* Fixed: Lawyer wins message not appearing in game summary
+* Fixed: Ninja not going invisible or leaving caltrops after an assassination
+* Fixed: Banshee scare ability not working
+* Fixed: Medium mediate ability not working
+* Fixed: Ghost roles not being able to open doors
+* Fixed: Several smaller bugs/errors
+
+## v0.12.0 BETA
 * Added: Compatibility with Among Us version 2024.10.29 & 2024.11.26
 * Added: "Crew Killers Continue" game setting
 * Added: "Last 2 No Venting" game setting
@@ -12,7 +23,7 @@
 * Fixed: Decoys rendering issues
 * Fixed: Several smaller bugs/errors
 
-* ## v0.11.13 BETA
+## v0.11.13 BETA
 * Added: Compatibility with Among Us version 2024.9.4
 * Added: More effects that can be tracked by the Spy
 * Added: Target icon for blackmail targets
