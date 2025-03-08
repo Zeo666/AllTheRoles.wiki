@@ -1,10 +1,10 @@
 ﻿## v0.12.2 BETA
 * Updated: Possessor control logic has been rewritten and now is no longer laggy
 * Fixed: Haunt button showing after a player is revived
-* Fixed: Some buttons being created in error
 * Fixed: Banshee button not appearing
+* Fixed: Some buttons being created in error
 * Fixed: Imitator appearing as the wrong role in meetings
-* Fixed: Imitator imitating Vigilate having no kill cooldown after meetings
+* Fixed: Imitator imitating Vigilante having no kill cooldown after meetings
 * Fixed: Imitator end game summary issues
 * Fixed: Tank being killable when attacked by players he has taunted
 * Fixed: Mystic mind vision getting stuck when watching someone die and then revived
