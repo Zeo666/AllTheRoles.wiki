@@ -1,4 +1,10 @@
-﻿## v0.12.2 BETA
+﻿## v0.12.3 BETA
+* Added: Compatibility with Among Us version 16.0.0 & 16.0.2
+* Updated: Refactored all Rpc Methods (hopefully better game stability)
+* Updated: If no Impostor roles selected in Draft mode until the last set of players, only Impostor roles will be available to choose
+* Fixed: Several smaller bugs/errors
+
+## v0.12.2 BETA
 * Updated: Possessor control logic has been rewritten and now is no longer laggy
 * Fixed: Haunt button showing after a player is revived
 * Fixed: Banshee button not appearing
