@@ -1,4 +1,15 @@
-﻿## v0.12.3 BETA
+﻿## v0.12.4 BETA
+* Added: Last game summary recap (use /summary in chat)
+* Updated: Draft mode with extra sound notifications and text colouring
+* Updated: Freeplay to include modifiers
+* Updated: Role based chat reports with new styling
+* Updated: Removed shapeshifter icon from player select menus
+* Fixed: Shooting players in meetings failing
+* Fixed: Several Rpc methods that were failing and causing crashes
+* Fixed: Players getting banned from lobbies
+* Fixed: Several smaller bugs/errors
+
+## v0.12.3 BETA
 * Added: Compatibility with Among Us version 16.0.0 & 16.0.2
 * Updated: Refactored all Rpc Methods (hopefully better game stability)
 * Updated: If no Impostor roles selected in Draft mode until the last set of players, only Impostor roles will be available to choose
