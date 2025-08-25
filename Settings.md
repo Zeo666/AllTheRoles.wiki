@@ -1,8 +1,7 @@
 ## Game Mode Settings
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Game Mode | What game mode the next game will be | Classic / Draft / All Any / Killing Only / Hide And Seek / Vanilla | Classic |
-| Enable Modifiers | Whether modifiers are assigned to players | Toggle | False |
+| Game Mode | What game mode the next game will be | Vanilla / Classic / Draft / Hide And Seek | Classic |
 
 -----------------------
 ## Draft Settings
@@ -14,7 +13,9 @@ Alternatively, you can choose Random, which will hide your role from everyone el
 |----------|:-------------:|:------:|:------:|
 | Hide role selections | Hide all role selections for each player | Toggle | False |
 | No Random Option | No random role option is available to select | Toggle | False |
+| Turn Timer | Time in seconds each player gets to choose their role | Time | 15s |
 
+<!--
 -----------------------
 ## Killing Only Settings
 | Name | Description | Type | Default |
@@ -25,7 +26,7 @@ Alternatively, you can choose Random, which will hide your role from everyone el
 | Add Arsonist | Whether Arsonist will be added to the role list | Toggle | True |
 | Add Plaguebearer | Whether Plaguebearer will be added to the role list | Toggle | True |
 | Add Reaper | Whether Reaper will be added to the role list | Toggle | True |
-
+-->
 -----------------------
 ## Hide And Seek Settings
 | Name | Description | Type | Default |
@@ -58,10 +59,20 @@ Alternatively, you can choose Random, which will hide your role from everyone el
 ## Role Settings
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Min Neutral Non-Killing Roles | The minimum number of Neutral non-killing roles a game can have | Number | 1 |
-| Max Neutral Non-Killing Roles | The maximum number of Neutral non-killing roles a game can have | Number | 1 |
+| Min Neutral Benign Roles | The minimum number of Neutral benign roles a game can have | Number | 1 |
+| Max Neutral Benign Roles | The maximum number of Neutral benign roles a game can have | Number | 1 |
+| Min Neutral Evil Roles | The minimum number of Neutral evil roles a game can have | Number | 1 |
+| Max Neutral Evil Roles | The maximum number of Neutral evil roles a game can have | Number | 1 |
 | Min Neutral Killing Roles | The minimum number of Neutral killing roles a game can have | Number | 1 |
 | Max Neutral Killing Roles | The maximum number of Neutral killing roles a game can have | Number | 1 |
+
+-----------------------
+## Modifier Settings
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Enable Modifiers | Whether modifiers are assigned to players | Toggle | False |
+| Min Modifiers | The minimum number of modifiers a game can have | Number | 1 |
+| Max Modifiers | The maximum number of modifiers a game can have | Number | 1 |
 
 -----------------------
 ## Custom Game Settings

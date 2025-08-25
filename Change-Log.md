@@ -1,4 +1,16 @@
-﻿## v0.12.4 BETA
+﻿## v0.12.5 BETA
+* Added: Compatibility with Among Us versions 16.0.5 & 16.1.0
+* Added: Compatibility with MS Store/Xbox App and Epic Games 64 bit versions of Among Us
+* Added: "Draft Turn Time" game setting
+* Added: "Min and Max Neutral Benign" role settings
+* Added: "Min and Max Neutral Evil" role settings
+* Updated: Draft mode rewritten with improved backend functionality and new selection UI
+* Removed: "All Any" & "Killing Only" game modes
+* Removed: "Min and Max Neutral Non Killing" role settings
+* Removed: Impostor Possessor Role (Temporary! Requires rework because players are being kicked from the game when using the ability)
+* Fixed: Several smaller bugs/errors
+
+## v0.12.4 BETA
 * Added: Last game summary recap (use /summary in chat)
 * Updated: Draft mode with extra sound notifications and text colouring
 * Updated: Freeplay to include modifiers
@@ -10,7 +22,7 @@
 * Fixed: Several smaller bugs/errors
 
 ## v0.12.3 BETA
-* Added: Compatibility with Among Us version 16.0.0 & 16.0.2
+* Added: Compatibility with Among Us versions 16.0.0 & 16.0.2
 * Updated: Refactored all Rpc Methods (hopefully better game stability)
 * Updated: If no Impostor roles selected in Draft mode until the last set of players, only Impostor roles will be available to choose
 * Fixed: Several smaller bugs/errors
