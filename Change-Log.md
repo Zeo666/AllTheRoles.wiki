@@ -1,4 +1,13 @@
-﻿## v0.12.5 BETA
+﻿## v0.12.6 BETA
+* Added: Compatibility with Among Us version 17.1.0
+* Added: Death reasons now show on player nameplates for the dead
+* Added: "Host" label now shows on host player nameplate in lobby
+* Added: Games can now be cancelled in the lobby before the countdown completes
+* Fixed: Notifications for all mod settings should no longer appear when a base game setting is changed
+* Fixed: Draft mode now correctly takes "Min & Max neutral role settings" into account when determining roles
+* Fixed: Several smaller bugs/errors
+
+## v0.12.5 BETA
 * Added: Compatibility with Among Us versions 16.0.5 & 16.1.0
 * Added: Compatibility with MS Store/Xbox App and Epic Games 64 bit versions of Among Us
 * Added: "Draft Turn Time" game setting

@@ -1,7 +1,7 @@
 ![](https://github.com/Zeo666/AllTheRoles/blob/main/Images/ATR-logo.png?raw=true)
 
 <p align="center">
-	<img src="https://badgen.net/static/AmongUs/16.1.0/red"> 
+	<img src="https://badgen.net/static/AmongUs/17.1.0/red"> 
 	<a href="https://github.com/Zeo666/AllTheRoles/releases/"><img src="https://badgen.net/github/release/Zeo666/AllTheRoles?icon=github"></a>
 	<a href="https://github.com/Zeo666/AllTheRoles/releases"><img alt="GitHub Downloads" src="https://img.shields.io/github/downloads/Zeo666/AllTheRoles/total"></a>
 	<a href="https://www.curseforge.com/among-us/all-mods/all-the-roles"><img alt="Curseforge Downloads" src="https://cf.way2muchnoise.eu/full_835250_downloads.svg"></a>
