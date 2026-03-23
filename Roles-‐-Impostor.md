@@ -295,7 +295,6 @@ The Sniper is an Impostor role that can kill players from a distance.
 | Can Kill Impostors | Sniper Can Kill Impostors | Toggle | False |
 | Can Vent | Whether the Sniper can Vent | Toggle | False |
 
-<!--
 -----------------------
 ## Possessor
 The Possessor is an Impostor role that can take control of players and kill them.
@@ -305,11 +304,11 @@ The Possessor is an Impostor role that can take control of players and kill them
 |----------|:-------------:|:------:|:------:|
 | Possessor | The percentage probability of the Possessor appearing | Percentage | 50% |
 | Possess Cooldown | Cooldown for using the Possess ability | Time | 25s |
+| Possess Duration | The duration of the Possess ability | Time | 1s |
 | Possess Casting Duration | The time that you need to stay next to the target in order to cast a spell on it | Time | 1s |
 | Possess Delay | The time after casting before the Possessor takes control of their victim | Time | 5s |
-| Possess Kill Cooldown | Cooldown for using the Kill ability once a victim is possessed | Time | 5s |
 | Can Vent | Whether the Possessor can Vent | Toggle | False |
--->
+
 -----------------------
 ## Vampire
 The Vampire is an Impostor role that can only kill when lights are off.\

@@ -1,7 +1,7 @@
 ## Game Mode Settings
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Game Mode | What game mode the next game will be | Vanilla / Classic / Draft / Hide And Seek | Classic |
+| Game Mode | What game mode the next game will be | Vanilla / Classic / Draft | Classic |
 
 -----------------------
 ## Draft Settings
@@ -14,46 +14,6 @@ Alternatively, you can choose Random, which will hide your role from everyone el
 | Hide role selections | Hide all role selections for each player | Toggle | False |
 | No Random Option | No random role option is available to select | Toggle | False |
 | Turn Timer | Time in seconds each player gets to choose their role | Time | 15s |
-
-<!--
------------------------
-## Killing Only Settings
-| Name | Description | Type | Default |
-|----------|:-------------:|:------:|:------:|
-| Neutral Roles | How many neutrals roles will spawn | Number | 1 |
-| Veteran Count | How many Veterans will spawn | Number | 1 |
-| Vigilante Count | How many Vigilantes will spawn | Number | 1 |
-| Add Arsonist | Whether Arsonist will be added to the role list | Toggle | True |
-| Add Plaguebearer | Whether Plaguebearer will be added to the role list | Toggle | True |
-| Add Reaper | Whether Reaper will be added to the role list | Toggle | True |
--->
------------------------
-## Hide And Seek Settings
-| Name | Description | Type | Default |
-|----------|:-------------:|:------:|:------:|
-| Hide And Seek Lead Time | Wait Period Duration | Time | 10s |
-| Hide And Seek Hide Time | Hide And Seek Timer | Time | 5m |
-| Hide And Seek Final Hide Time | Hide And Seek Final Hide Time | Time | 10s |
-| Hide And Seek Use Flashlight | Hide And Seek Use Flashlight | Toggle | True |
-| Task Punish Time | Task Punish Time | Time | 10s |
-| All Task Punish Time | All Task Punish Time | Time | 20s |
-| Hunter Vision | Hunter Vision | Factor | 0.4x |
-| Hunter Flashlight Size | Hunter Flashlight Size | Factor | 0.35x |
-| Hunter Final Time Speed | Hunter Final Time Speed | Factor | 1.2x |
-| Hunter Light Cooldown | Hunter Light Cooldown | Time | 25s |
-| Hunter Light Duration | Hunter Light Duration | Time | 5s |
-| Hunter Admin Cooldown | Hunter Admin Cooldown | Time | 5s |
-| Hunter Admin Duration | Hunter Admin Duration | Time | 10s |
-| Hunter Arrow Cooldown | Hunter Arrow Cooldown | Time | 5s |
-| Hunter Arrow Duration | Hunter Arrow Duration | Time | 5s |
-| Hunted Vision | Hunted Vision | Factor | 0.6x |
-| Hunted Flashlight Size | Hunted Flashlight Size | Factor | 0.25x |
-| Hunted Defense Options | Hunted Defense Options | Shield / Vent / Both | Shield |
-| Hunted Shield Cooldown | Hunted Shield Cooldown | Time | 25 |
-| Hunted Shield Duration | Hunted Shield Duration | Time | 5s |
-| Hunted Shield Rewind | Hunted Shield Rewind | Time | 2s | 
-| Hunted Vent Duration | Hunted Vent Duration | Time | 3s |
-| Hunted Vent Charges | Hunted Vent Charges | Number | 3 |
 
 -----------------------
 ## Role Settings

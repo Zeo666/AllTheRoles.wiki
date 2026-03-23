@@ -1,4 +1,35 @@
-﻿## v0.12.6 BETA
+﻿## v0.13.0 BETA
+* Added: Compatibility with Among Us version 17.2.2
+* Added: New anti cheat system
+* Added: Investigator can now place cameras and view them from their own dialog
+* Returned: Possessor impostor role
+* Updated: All new button sprites
+* Updated: New priest sanctify sprite
+* Updated: New blood sprites
+* Updated: New footprint sprites
+* Updated: New transporter beacon sprite
+* Updated: New medium spirit sprite
+* Updated: New target and swapper icon sprites
+* Updated: Veteran has their own vent button sprite
+* Updated: New post death zoom button sprite and position
+* Updated: Swooper can now unswoop when they want
+* Updated: Lawyer and Witch meeting icons now have tooltips 
+* Updated: Mystic mind vision ability now uses a player in player camera view
+* Updated: Undertaker drag body logic has been reworked
+* Updated: Snitch reveal handling has been reworked so all bad guys show as red
+* Updated: Draft now once again handles player disconnects
+* Updated: Refined Game Summary to properly show death reasons
+* Updated: Region drop box has been enlarged
+* Fixed: Game Settings now properly sync from Host to Client
+* Fixed: Mini can now access certain tasks that were once out of reach
+* Fixed: Death reasons no longer show directly after a kill for the dead player
+* Fixed: Many bugs relating to the Avenger
+* Fixed: Random disconnects for the Witch
+* Fixed: Several smaller bugs/errors
+* Removed: Time Shield ability from Time Lord
+* Removed: Hide and Seek game mode
+
+## v0.12.6 BETA
 * Added: Compatibility with Among Us version 17.1.0
 * Added: Death reasons now show on player nameplates for the dead
 * Added: "Host" label now shows on host player nameplate in lobby

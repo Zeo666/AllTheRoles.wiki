@@ -18,7 +18,7 @@ In the following meeting, The Detective will receive a report on any dead body o
 ## Investigator
 The Investigator is a Crewmate that can see the footprints of players.\
 Every footprint disappears after a set amount of time.\
-The Investigator can view the security cameras from anywhere on the map.
+The Investigator can also view the self placed cameras from anywhere on the map.
 
 **Game Options**
 | Name | Description | Type | Default |
@@ -29,8 +29,10 @@ The Investigator can view the security cameras from anywhere on the map.
 | Footprint Duration | The amount of time that the footprint stays on the ground for | Time | 10s |
 | Anonymous Footprint | When enabled, all footprints are grey instead of the player's colors | Toggle | False |
 | Footprint Vent Visible | Whether footprints near vents are shown | Toggle | False |
-| Camera Charges | The number of times the Investigator can view cameras | Number | 4 |
-| Camera Duration | The duration of one camera charge | Time | 10s |
+| Place Camera Cooldown | The number of times the Investigator can place cameras | Number | 4 |
+| Max Camera Charges | The number of times the Investigator can place cameras | Number | 4 |
+| View Cameras Cooldown | The cooldown of viewing the camera dialog | Time | 10s |
+| View Cameras Duration | The duration of viewing he camera dialog | Time | 10s |
 
 -----------------------
 ## Mystic
@@ -294,7 +296,6 @@ In the following meeting, the Medium will receive a report on any soul they ques
 The Time Lord is a Crewmate that can rewind time and reverse the positions of all players.\
 If enabled, any players killed during this time will be revived.\
 Nothing but movements and kills are affected.\
-The Time Lord also has a Time Shield that they can use to protect themselves and the attacker will get rewinded by themselves.\
 If enabled, the Time Lord can't use Vitals to make things more balanced.
 
 **Game Options**
@@ -306,8 +307,6 @@ If enabled, the Time Lord can't use Vitals to make things more balanced.
 | Rewind Cooldown | The cooldown of the Time Lord's Rewind button | Time | 25s |
 | Max Uses | The amount of times the Rewind ability can be used | Number | 5 |
 | Can use Vitals | Whether the Time Lord has the ability to use Vitals | Toggle | False |
-| Time Shield Cooldown | Time Shield Cooldown | Time | 25s |
-| Time Shield Duration | Time Shield Duration | Time | 5s |
 
 -----------------------
 ## Transporter
