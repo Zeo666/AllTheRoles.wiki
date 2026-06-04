@@ -1,7 +1,18 @@
 ## Game Mode Settings
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Game Mode | What game mode the next game will be | Vanilla / Classic / Draft | Classic |
+| Game Mode | What game mode the next game will be | Vanilla / Classic / Draft / Role List | Classic |
+
+-----------------------
+## Role Settings
+| Name | Description | Type | Default |
+|----------|:-------------:|:------:|:------:|
+| Min Neutral Benign Roles | The minimum number of Neutral benign roles a game can have | Number | 1 |
+| Max Neutral Benign Roles | The maximum number of Neutral benign roles a game can have | Number | 1 |
+| Min Neutral Evil Roles | The minimum number of Neutral evil roles a game can have | Number | 1 |
+| Max Neutral Evil Roles | The maximum number of Neutral evil roles a game can have | Number | 1 |
+| Min Neutral Killing Roles | The minimum number of Neutral killing roles a game can have | Number | 1 |
+| Max Neutral Killing Roles | The maximum number of Neutral killing roles a game can have | Number | 1 |
 
 -----------------------
 ## Draft Settings
@@ -16,15 +27,47 @@ Alternatively, you can choose Random, which will hide your role from everyone el
 | Turn Timer | Time in seconds each player gets to choose their role | Time | 15s |
 
 -----------------------
-## Role Settings
+## Role List Settings
+The Role List dictates what roles will spawn in game.\
+However many players there are in a game, will dictate the last slot used,\
+for example, if there are 9 players, only the first 9 slots will be used.
+
+### Buckets
+- Random Crewmate
+- Crewmate Investigative
+- Crewmate Protective
+- Crewmate Power
+- Crewmate Killing
+- Crewmate Support
+- Non-Impostor
+- Random Neutral
+- Neutral Benign
+- Neutral Evil
+- Neutral Killing
+- Random Impostor
+- Impostor Deceptive
+- Impostor Killing
+- Impostor Support
+- Any
+
+### Game Options
 | Name | Description | Type | Default |
 |----------|:-------------:|:------:|:------:|
-| Min Neutral Benign Roles | The minimum number of Neutral benign roles a game can have | Number | 1 |
-| Max Neutral Benign Roles | The maximum number of Neutral benign roles a game can have | Number | 1 |
-| Min Neutral Evil Roles | The minimum number of Neutral evil roles a game can have | Number | 1 |
-| Max Neutral Evil Roles | The maximum number of Neutral evil roles a game can have | Number | 1 |
-| Min Neutral Killing Roles | The minimum number of Neutral killing roles a game can have | Number | 1 |
-| Max Neutral Killing Roles | The maximum number of Neutral killing roles a game can have | Number | 1 |
+| Slot 1 | What role type can appear in Slot 1 | See Above for Buckets | Random Crewmate |
+| Slot 2 | What role type can appear in Slot 2 | See Above for Buckets | Random Crewmate |
+| Slot 3 | What role type can appear in Slot 3 | See Above for Buckets | Random Crewmate |
+| Slot 4 | What role type can appear in Slot 4 | See Above for Buckets | Random Impostor |
+| Slot 5 | What role type can appear in Slot 5 | See Above for Buckets | Random Crewmate |
+| Slot 6 | What role type can appear in Slot 6 | See Above for Buckets | Random Crewmate |
+| Slot 7 | What role type can appear in Slot 7 | See Above for Buckets | Random Crewmate |
+| Slot 8 | What role type can appear in Slot 8 | See Above for Buckets | Random Crewmate |
+| Slot 9 | What role type can appear in Slot 9 | See Above for Buckets | Random Impostor |
+| Slot 10 | What role type can appear in Slot 10 | See Above for Buckets | Random Crewmate |
+| Slot 11 | What role type can appear in Slot 11 | See Above for Buckets | Random Crewmate |
+| Slot 12 | What role type can appear in Slot 12 | See Above for Buckets | Random Crewmate |
+| Slot 13 | What role type can appear in Slot 13 | See Above for Buckets | Random Crewmate |
+| Slot 14 | What role type can appear in Slot 14 | See Above for Buckets | Random Impostor |
+| Slot 15 | What role type can appear in Slot 15 | See Above for Buckets | Random Crewmate |
 
 -----------------------
 ## Modifier Settings

@@ -1,7 +1,8 @@
 ## Contributors
 <b>[HannahTheBeef](https://ko-fi.com/hannahthebeef)</b> - For button graphics, ingame art & hats.\
 <b>Blankboi</b> & <b>MC-AS-Huier</b> - For the simplified Chinese translation.\
-<b>[Himicane](https://www.twitch.tv/himicane)</b> - For providing so many hats previously seen in TownOfUs-R
+<b>[Himicane](https://www.twitch.tv/himicane)</b> - For providing so many hats previously seen in TownOfUs-R.\
+<b>BaconEvan</b> - For moderating the ATR Discord server.
 
 ## Mod Development
 [BepInEx](https://github.com/BepInEx) - For hooking game functions.\

@@ -1,4 +1,17 @@
-﻿## v0.13.0 BETA
+﻿## v0.14.0 BETA
+* Added: Compatibility with Among Us version 17.3.0
+* Added: Role List game mode
+* Added: Keybind display on ability buttons (can be toggled in client settings)
+* Added: Roles and modifiers to freeplay mode
+* Updated: Updated client side settings UI
+* Updated: Unified system chat messages
+* Updated: Better Submerged map support
+* Updated: Many underlying systems have been reworked to improve stability and performance
+* Fixed: Disperser button graphics not showing correctly
+* Fixed: Several smaller bugs/errors
+* Removed: Time Shield game settings as they are no longer required
+
+## v0.13.0 BETA
 * Added: Compatibility with Among Us version 17.2.2
 * Added: New anti cheat system
 * Added: Investigator can now place cameras and view them from their own dialog
