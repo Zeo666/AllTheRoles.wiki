@@ -10,6 +10,7 @@
 * Fixed: Disperser button graphics not showing correctly
 * Fixed: Several smaller bugs/errors
 * Removed: Time Shield game settings as they are no longer required
+* Removed: ATR, Submerged & LevelImposter download functionality
 
 ## v0.13.0 BETA
 * Added: Compatibility with Among Us version 17.2.2
