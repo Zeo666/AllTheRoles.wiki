@@ -1,4 +1,8 @@
-﻿## v0.14.0 BETA
+﻿## v0.14.1 BETA
+* Added: Compatibility with Among Us version 17.4.0
+* Fixed: Game no longer crashes on start up for 64 bit versions of Among Us
+
+## v0.14.0 BETA
 * Added: Compatibility with Among Us version 17.3.0
 * Added: Role List game mode
 * Added: Keybind display on ability buttons (can be toggled in client settings)
