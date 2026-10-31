@@ -1,4 +1,12 @@
-﻿## v0.14.1 BETA
+﻿## v0.14.2 BETA
+* Added: Compatibility with Among Us version 19.0.0
+* Added: More role based event notifications
+* Updated: Players can no longer select standard regions in the create lobby screen, only modded regions
+* Fixed: Crewmate role options are no longer missing in the Guessing menu
+* Fixed: You can now vote again after using the Guessing menu
+* Fixed: Several smaller bugs/errors
+
+## v0.14.1 BETA
 * Added: Compatibility with Among Us version 17.4.0
 * Fixed: Game no longer crashes on start up for 64 bit versions of Among Us
 
